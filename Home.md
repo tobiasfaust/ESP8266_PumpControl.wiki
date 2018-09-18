@@ -13,10 +13,10 @@ Nach erfolgreichem Verbinden im WLAN Netzwerk sind folgende Einstellungen mögli
 ### PIN Konfiguration
 Auf dieser Seite werden alle Einstellung der Pin Hardware Konfiguration eingestellt.
 
-| LfdNr | Pin       | Bsp. Value | Beschreibung                                                              |
-| :---: | :---:     | :---:      | :---                                                                      |
-| 1     | Pin SDA   | 0          | GPIO des Pin, der für I2C SDA genutzt wird                                |
-| 1     | Pin SDA   | 4          | GPIO des Pin, der für I2C SCL genutzt wird                                |
+| LfdNr | Pin       | Bsp. Value | Beschreibung                               |
+| :---: | :---:     | :---:      | :---                                       |
+| 1     | Pin SDA   | 0          | GPIO des Pin, der für I2C SDA genutzt wird |
+| 1     | Pin SDA   | 4          | GPIO des Pin, der für I2C SCL genutzt wird |
 
 ### Sensor Konfiguration
 Auf dieser Seite wird der Sensor HC-SR04 korrekt eingestellt und auf den Regenwasserspeicher kalibiert. 
@@ -59,7 +59,7 @@ Für den PCF8574:
 | ''1''| ''1''| ''1''| 0x27| 57 - 64|
 
 
-For the PCF8574A:
+Für den PCF8574A:
 
 | A0   | A1   | A2   | Address| Port range|
 | :---: | :---: | :---: | :---: | :---: |
@@ -72,6 +72,21 @@ For the PCF8574A:
 | ''0''| ''1''| ''1''| 0x3E| 113 - 120|
 | ''1''| ''1''| ''1''| 0x3F| 121 - 128|
 
+Für die internen ESP8266 GPIO Ports. Die definierten i2c und Sensor Ports sind nicht auswählbar:
+
+| GPIO | Name | Port |
+| :---: | :---: | :---: |
+| 0     | D3    | 200   |
+| 1     | D10   | 201   |
+| 2     | D4    | 202   |
+| 3     | D9    | 203   |
+| 4     | D2    | 204   |
+| 5     | D1    | 205   |
+| 12    | D6    | 212   |
+| 13    | D7    | 213   |
+| 14    | D5    | 214   |
+| 15    | D8    | 215   |
+| 16    | D0    | 216   |
 
 ### Automatik Konfiguration
 Auf dieser Seite können diverse Automatikfunktionen eingestellt werden.
