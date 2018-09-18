@@ -19,7 +19,7 @@ Auf dieser Seite werden alle Einstellung der Pin Hardware Konfiguration eingeste
 | 2     | MQTT Port   | 1883       | Port Nummer des MQTT Servers |
 | 3     | MQTT Root   | PumpControl| Eindeutiger Basisname dieses Devices im MQTT  |
 | 4     | Pin SDA     | 0          | GPIO des Pin, der für I2C SDA genutzt wird |
-| 5     | Pin SDA     | 4          | GPIO des Pin, der für I2C SCL genutzt wird |
+| 5     | Pin SCL     | 4          | GPIO des Pin, der für I2C SCL genutzt wird |
 | 6     | Pin HC-SR04 Trigger | 12 | Pin des ESP auf dem das TriggerSignal für den HC-SR04 liegt |
 | 7     | Pin HC-SR04 Echo | 13 | Pin des ESP auf dem das EchoSignal für den HC-SR04 liegt |
 | 8     | Adresse PCF8574 | 38 | i2c Adresse des PCF8574 in hex (ohne 0x), 38 = 0x38|
