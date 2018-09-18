@@ -1,0 +1,19 @@
+Welcome to the ESP8266_PumpControl wiki!
+
+## Bewässerungssteuerung für ein Hauswasserwerk sowie automatisierter Umschaltung bei leerer Zisterne auf Trinkwasser
+
+Entwicklung ist noch in Arbeit, Alphastatus noch nicht erreicht
+
+## Einstellungen
+Nach dem Flaschen der Firmware startet der ESP im AccessPontModus mit dem AccesspointNamen: *xxxx* und dem Passwort: *xxxxx* 
+Nach Connect befindet sich der Login Screen unter: http://192.168.4.1 zur Auswahl des WLAN Netzwerkes und des WLAN Schlüssels. Siehe auch Referenz zum WiFiManager (https://github.com/tzapu/WiFiManager)
+
+Nach erfolgreichem Verbinden im WLAN Netzwerk sind folgende Einstellungen möglich:
+
+### PIN Konfiguration
+
+### Sensor Konfiguration
+
+### Ventil Konfiguration
+
+### Automatik Konfiguration
