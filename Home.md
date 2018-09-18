@@ -21,18 +21,15 @@ Auf dieser Seite werden alle Einstellung der Pin Hardware Konfiguration eingeste
 ### Sensor Konfiguration
 Auf dieser Seite wird der Sensor HC-SR04 korrekt eingestellt und auf den Regenwasserspeicher kalibiert. 
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
 
 ### Ventil Konfiguration
 Auf dieser Seite werden alle verfügbaren Ventile mit aktiviert/deaktiviert, mit einem MQTT Substring versehen auf welches jedes Ventil individuell regaieren soll sowie die dazugehörige Ventil-Portadresse des PCF8574 eingestellt
 
+
 ### Automatik Konfiguration
 Auf dieser Seite können diverse Automatikfunktionen eingestellt werden.
 
-| LfdNr | Aktiv   | Automatik Name             |LangBeschreibung                                          |
-| :---: | :---:   | :---                            | :---                                                     |
-| 1     | Ja/Nein | 3WegeVentil Trinkwasser Bypass  |Beim Erreichen des Sensor Schwellwertes wird schaltet das 3 WegeVentil um|
-| 2     | Ja/Nein | Ventil Trinkwasser Bypass       |Wenn das 3WegeVentil auf Trinkwasserposition steht, wird bei jedem Ventilschaltvorgang dieses Ventil syncron aktiviert. Damit liegt Trinkwasser nur dann auf der Leitung, wenn wirklich ein Bewässerungsventil aktiviert ist, ansonsten ist die Trinkwasserzufuhr drucklos. Das Ventil wird 3sek *vor* dem Schließen des letzten Ventils geschlossen um Drucklosigkeit zu gewährleisten|
+| LfdNr | Aktiv   | Automatik Name                  |LangBeschreibung                                             |
+| :---: | :---:   | :---                            | :---                                                        |
+| 1     | Ja/Nein | 3WegeVentil Trinkwasser Bypass  |Beim Erreichen des Sensor Schwellwertes wird schaltet das 3 WegeVentil um |
+| 2     | Ja/Nein | Ventil Trinkwasser Bypass       |Wenn das 3WegeVentil auf Trinkwasserposition steht, wird bei jedem Ventilschaltvorgang dieses Ventil syncron aktiviert. Damit liegt Trinkwasser nur dann auf der Leitung, wenn wirklich ein Bewässerungsventil aktiviert ist, ansonsten ist die Trinkwasserzufuhr drucklos. Das Ventil wird 3sek *vor* dem Schließen des letzten Ventils geschlossen um Drucklosigkeit zu gewährleisten |
