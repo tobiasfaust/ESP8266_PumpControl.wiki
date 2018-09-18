@@ -35,15 +35,18 @@ Auf dieser Seite werden alle verfügbaren Ventile mit aktiviert/deaktiviert, mit
 | ...     | ... | ...        | 1...128 | | 
 | 16     | Ja/Nein | Ventil16         | 1...128 | Bis zu 16 Ventie sind aktuell möglich|
 
+
 Folgende MQTT Kommandos sind möglich. Die "Value" Angabe erfolgt in Sekunden.
 
 | LfdNr | MQTT Kommando | Syntax          | Beispiel |
 | :---: | :---          | :---            | :---     |
-| 1     | on-for-timer  | <Hostname>/<Substring>/on-for-timer <value>| PumpControl/Ventil1/on-for-timer 300|
+| 1     | on-for-timer  | \<Hostname\>/\<Substring\>/on-for-timer \<value\>| PumpControl/Ventil1/on-for-timer 300|
+
 
 Die Angabe der Portnummer gestaltet sich wie folgt:
 
-For the PCF8574:
+Für den PCF8574:
+
 | A0   | A1   | A2   | Address|Port range|
 | ''0''| ''0''| ''0''| 0x20| 1 - 8|
 | ''1''| ''0''| ''0''| 0x21| 9 - 16|
@@ -54,7 +57,9 @@ For the PCF8574:
 | ''0''| ''1''| ''1''| 0x26| 49 - 56|
 | ''1''| ''1''| ''1''| 0x27| 57 - 64|
 
+
 For the PCF8574A:
+
 | A0   | A1   | A2   | Address| Port range|
 | ''0''| ''0''| ''0''| 0x38| 65 - 72|
 | ''1''| ''0''| ''0''| 0x39| 73 - 80|
