@@ -92,7 +92,7 @@ Für die internen ESP8266 GPIO Ports. Die definierten i2c und Sensor Ports sind 
 Auf dieser Seite können diverse Automatikfunktionen eingestellt werden.
 
 | LfdNr | Aktiv   | Automatik Name                  | Einstellung | LangBeschreibung |
-| :---: | :---:   | :---                            | :---:       | :--- |
+| :---: | :---:   | :---                            | :---:       | :------------------------------------------------------------------------ |
 | 1     | Ja/Nein | Sensor Treshold Min             | 1...65000   | Schellwert in %, ab welchem Wasserstand im Regenspeicher das 3WegeVentil auf Trinkwasserumschalten soll, zb. 26| 
 | 2     | Ja/Nein | Sensor Treshold Max             | 1...65000   | Schellwert in %, ab welchem Wasserstand im Regenspeicher das 3WegeVentil zurück auf den Regenspeicher umstellen soll, zb. 30| 
 | 3     | Ja/Nein | 3WegeVentil Trinkwasser Bypass  | Ventilauswahl | Beim Erreichen des Sensor Schwellwertes wird schaltet das 3 WegeVentil um |
