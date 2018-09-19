@@ -31,6 +31,7 @@ Auf dieser Seite wird der Sensor HC-SR04 korrekt eingestellt und auf den Regenwa
 
 | LfdNr | Name                  | Bsp. Value | Beschreibung                                         |
 | :---: | :---:                 | :---:      | :---                                                 |
+| 1     | Messintervall         | 30         | Messintervall des Abstandsensors HC-SR04 in Sekunden |
 | 1     | Abstand Sensor max    | 110        | Maximaler Abstand vom Sensor zum Boden des Regenspeichers wenn er leer ist. |
 | 2     | Abstand Sensor min    | 5          | Kleinster Abstand vom Sensor zur Wasseroberfläche wenn der Regenspeichers komplett gefüllt ist. Der Sensormuss mindestens 3 cm Abstand zur Wasseroberfläche haben, ansonsten wird die Messung fehlerhaft|
 
