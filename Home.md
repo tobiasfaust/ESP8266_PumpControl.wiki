@@ -5,7 +5,7 @@
 Entwicklung ist noch in Arbeit, Alphastatus noch nicht erreicht
 
 ## Einstellungen
-Nach dem Flaschen der Firmware startet der ESP im AccessPontModus mit dem AccesspointNamen: *xxxx* und dem Passwort: *xxxxx* 
+Nach dem Flaschen der Firmware startet der ESP im AccessPontModus mit dem AccesspointNamen: **AutoConnectAP ** und dem Passwort: **password **
 Nach Connect befindet sich der Login Screen unter: http://192.168.4.1 zur Auswahl des WLAN Netzwerkes und des WLAN Schlüssels. Siehe auch Referenz zum WiFiManager (https://github.com/tzapu/WiFiManager)
 
 Nach erfolgreichem Verbinden im WLAN Netzwerk sind folgende Einstellungen möglich:
@@ -22,8 +22,7 @@ Auf dieser Seite werden alle Einstellung der Pin Hardware Konfiguration eingeste
 | 5     | Pin SCL     | 4          | GPIO des Pin, der für I2C SCL genutzt wird |
 | 6     | Pin HC-SR04 Trigger | 12 | Pin des ESP auf dem das TriggerSignal für den HC-SR04 liegt |
 | 7     | Pin HC-SR04 Echo | 13 | Pin des ESP auf dem das EchoSignal für den HC-SR04 liegt |
-| 8     | Adresse PCF8574 | 38 | i2c Adresse des PCF8574 in hex (ohne 0x), 38 = 0x38|
-| 9     | Adresse OLED1306 | 3C | i2c Adresse des OLED 1306 in hex (ohne 0x), 3C = 0x3C|
+| 8     | Adresse OLED1306 | 3C | i2c Adresse des OLED 1306 in hex (ohne 0x), 3C = 0x3C|
 
 
 ### Sensor Konfiguration
