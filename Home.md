@@ -2,10 +2,18 @@
 
 ## Bewässerungssteuerung für ein Hauswasserwerk sowie automatisierter Umschaltung bei leerer Zisterne auf Trinkwasser
 
-Entwicklung ist noch in Arbeit, Alphastatus noch nicht erreicht
+Entwicklung ist noch in Arbeit, Alphastatus bereits erreicht. Grundsätzlich funktionsfähig. Bugs noch möglich
+
+## Features
+* Steuerung beliebig viele Ventile/Relais über Kaskadierung von PCF8274 Controllern
+* kontinuierliche Messung des Füllstandes einer Zisterne per Ultraschall
+* Anzeige des prozentualen Füllstandes über ein OLED
+* Unterstützung einer automatisierten Umschaltung auf eine alternative Wasserzufuhr (zb. Trinkwasser) bei leerer Zisterne
+* Einstellung einer maximalen, gleichzeitigen Bewässerung je nach maximal möglicher Fördermenge
+* selbständiges Schließen der Ventile nach Erreichen der Öffnungsdauer (on-for-timer)
 
 ## Einstellungen
-Nach dem Flaschen der Firmware startet der ESP im AccessPontModus mit dem AccesspointNamen: *AutoConnectAP* und dem Passwort: *password*
+Nach dem Flashen der Firmware startet der ESP im AccessPontModus mit dem AccesspointNamen: *AutoConnectAP* und dem Passwort: *password*
 
 Nach Connect befindet sich der Login Screen unter: http://192.168.4.1 zur Auswahl des WLAN Netzwerkes und des WLAN Schlüssels. Siehe auch Referenz zum WiFiManager (https://github.com/tzapu/WiFiManager)
 
