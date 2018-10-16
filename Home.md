@@ -11,20 +11,21 @@ Nach Connect befindet sich der Login Screen unter: http://192.168.4.1 zur Auswah
 
 Nach erfolgreichem Verbinden im WLAN Netzwerk sind folgende Einstellungen möglich:
 
-### PIN Konfiguration
-Auf dieser Seite werden alle Einstellung der Pin Hardware Konfiguration eingestellt.
+### Basis Konfiguration
+Auf dieser Seite werden alle Basis-Einstellungen eingestellt.
 
-| LfdNr | Pin         | Bsp. Value | Beschreibung                               |
+| LfdNr | Einstellung | Bsp. Value | Beschreibung                               |
 | :---: | :---:       | :---:      | :---                                       |
-| 1     | MQTT Host   | 192.178.1.10 | IP-Adresse des MQTT Servers |
-| 2     | MQTT Port   | 1883       | Port Nummer des MQTT Servers |
-| 3     | MQTT Root   | PumpControl| Eindeutiger Basisname dieses Devices im MQTT  |
+| 1     | Gerätename  | PumpControl| Eindeutiger Name dieses Devices. Dieses ist auch gleichzeitig das erste Identitätsmerkmal im MQTT |
+| 2     | MQTT Host   | 192.178.1.10 | IP-Adresse des MQTT Servers |
+| 3     | MQTT Port   | 1883       | Port Nummer des MQTT Servers |
 | 4     | Pin SDA     | 0          | GPIO des Pin, der für I2C SDA genutzt wird |
 | 5     | Pin SCL     | 4          | GPIO des Pin, der für I2C SCL genutzt wird |
 | 6     | Pin HC-SR04 Trigger | 12 | Pin des ESP auf dem das TriggerSignal für den HC-SR04 liegt |
 | 7     | Pin HC-SR04 Echo | 13 | Pin des ESP auf dem das EchoSignal für den HC-SR04 liegt |
 | 8     | Adresse OLED1306 | 3C | i2c Adresse des OLED 1306 in hex (ohne 0x), 3C = 0x3C|
-
+| 9     | externes Javascript | <URL> | Hier kann ein externes Javascript-File angegeben werden welches beim Web-Konfigurationsaufruf geladen wird. Default: https://raw.githubusercontent.com/tobiasfaust/ESP8266_PumpControl/master/javascript.js |
+| 10     | externes CSS | <URL> | Hier kann ein externes CSS-File angegeben werden welches beim Web-Konfigurationsaufruf geladen wird. Default: https://raw.githubusercontent.com/tobiasfaust/ESP8266_PumpControl/master/style.css |
 
 ### Sensor Konfiguration
 Auf dieser Seite wird der Sensor HC-SR04 korrekt eingestellt und auf den Regenwasserspeicher kalibiert. 
@@ -101,12 +102,12 @@ Für die internen ESP8266 GPIO Ports. Die definierten i2c und Sensor Ports sind 
 
 
 ### Automatik Konfiguration
-Auf dieser Seite können diverse Automatikfunktionen eingestellt werden.
+Auf dieser Seite können diverse Automatikfunktionen eingestellt werden. Bei Einstellung "Ventilauswahl" können nur die Ventile ausgewählt werden, die im Reiter "Ventil Konfiguration" konfiguriert worden sind.
 
 | LfdNr | Aktiv   | Automatik Name                  | Einstellung | LangBeschreibung |
 | :---: | :---:   | :---                            | :---:       | :------------------------------------------------------------------------ |
-| 1     | Ja/Nein | Sensor Treshold Min             | 1...65000   | Schwellwert in %, ab welchem Wasserstand im Regenspeicher das 3WegeVentil auf Trinkwasserumschalten soll, zb. 26| 
-| 2     | Ja/Nein | Sensor Treshold Max             | 1...65000   | Schwellwert in %, ab welchem Wasserstand im Regenspeicher das 3WegeVentil zurück auf den Regenspeicher umstellen soll, zb. 30| 
+| 1     | - | Sensor Treshold Min             | 1...100   | Schwellwert in %, ab welchem Wasserstand im Regenspeicher das 3WegeVentil auf Trinkwasserumschalten soll, zb. 26| 
+| 2     | - | Sensor Treshold Max             | 1...100   | Schwellwert in %, ab welchem Wasserstand im Regenspeicher das 3WegeVentil zurück auf den Regenspeicher umstellen soll, zb. 30| 
 | 3     | Ja/Nein | 3WegeVentil Trinkwasser Bypass  | Ventilauswahl | Beim Erreichen des Sensor Schwellwertes schaltet das 3 WegeVentil um |
 | 4     | Ja/Nein | Ventil Trinkwasser Bypass       | Ventilauswahl |Wenn das 3WegeVentil auf Trinkwasserposition steht, wird bei jedem Ventilschaltvorgang dieses Ventil syncron aktiviert. Damit liegt Trinkwasser nur dann auf der Leitung, wenn wirklich ein Bewässerungsventil aktiviert ist, ansonsten ist die Trinkwasserzufuhr drucklos. Das Ventil wird 3sek **vor** dem Schließen des letzten Ventils geschlossen um Drucklosigkeit zu gewährleisten |
-|5      | Ja/Nein | Max. parallel                   | 0..16 | Anzahl der maximalen parallel geöffneten Ventile. Die Einstellung hängt von der maximalen Durchflussmenge ab um einen minimalen Betriebsdruck an den Bewässerungsaktoren zu gewährleisten. Auswahl 0 bedeutet = deaktiviert|
+|5      | - | Max. parallel                   | 0..16 | Anzahl der maximalen parallel geöffneten Ventile. Die Einstellung hängt von der maximalen Durchflussmenge ab um einen minimalen Betriebsdruck an den Bewässerungsaktoren zu gewährleisten. Auswahl 0 bedeutet = deaktiviert|
