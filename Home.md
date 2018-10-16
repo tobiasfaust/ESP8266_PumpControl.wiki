@@ -5,7 +5,7 @@
 Entwicklung ist noch in Arbeit, Alphastatus bereits erreicht. Grundsätzlich funktionsfähig. Bugs noch möglich
 
 ## Features
-* Steuerung beliebig viele Ventile/Relais über Kaskadierung von PCF8274 Controllern
+* Steuerung beliebig viele Ventile/Relais über Kaskadierung von PCF8574 Controllern
 * kontinuierliche Messung des Füllstandes einer Zisterne per Ultraschall
 * Anzeige des prozentualen Füllstandes über ein OLED
 * Unterstützung einer automatisierten Umschaltung auf eine alternative Wasserzufuhr (zb. Trinkwasser) bei leerer Zisterne
