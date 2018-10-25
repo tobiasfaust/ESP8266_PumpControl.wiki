@@ -2,15 +2,17 @@
 
 ## Bewässerungssteuerung für ein Hauswasserwerk sowie automatisierter Umschaltung bei leerer Zisterne auf Trinkwasser
 
-Entwicklung ist noch in Arbeit, Alphastatus bereits erreicht. Grundsätzlich funktionsfähig. Bugs noch möglich
+Entwicklung ist im Betatstatus. Bugs können noch auftreten
 
 ## Features
 * Steuerung beliebig viele Ventile/Relais über Kaskadierung von PCF8574 Controllern
 * kontinuierliche Messung des Füllstandes einer Zisterne per Ultraschall
 * Anzeige des prozentualen Füllstandes über ein OLED
+* pushen des Füllstandes per MQTT
 * Unterstützung einer automatisierten Umschaltung auf eine alternative Wasserzufuhr (zb. Trinkwasser) bei leerer Zisterne
 * Einstellung einer maximalen, gleichzeitigen Bewässerung je nach maximal möglicher Fördermenge
 * selbständiges Schließen der Ventile nach Erreichen der Öffnungsdauer (on-for-timer)
+* Steuerung vollstaändig per MQTT
 
 ## Einstellungen
 Nach dem Flashen der Firmware startet der ESP im AccessPontModus mit dem AccesspointNamen: *AutoConnectAP* und dem Passwort: *password*
