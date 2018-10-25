@@ -121,3 +121,7 @@ Auf dieser Seite können diverse Automatikfunktionen eingestellt werden. Bei Ein
 | 3     | Ja/Nein | 3WegeVentil Trinkwasser Bypass  | Ventilauswahl | Beim Erreichen des Sensor Schwellwertes schaltet das 3 WegeVentil um |
 | 4     | Ja/Nein | Ventil Trinkwasser Bypass       | Ventilauswahl |Wenn das 3WegeVentil auf Trinkwasserposition steht, wird bei jedem Ventilschaltvorgang dieses Ventil syncron aktiviert. Damit liegt Trinkwasser nur dann auf der Leitung, wenn wirklich ein Bewässerungsventil aktiviert ist, ansonsten ist die Trinkwasserzufuhr drucklos. Das Ventil wird 3sek **vor** dem Schließen des letzten Ventils geschlossen um Drucklosigkeit zu gewährleisten |
 |5      | - | Max. parallel                   | 0..16 | Anzahl der maximalen parallel geöffneten Ventile. Die Einstellung hängt von der maximalen Durchflussmenge ab um einen minimalen Betriebsdruck an den Bewässerungsaktoren zu gewährleisten. Auswahl 0 bedeutet = deaktiviert|
+
+## Beispiel Hardwareaufbau
+![](https://uploads.tapatalk-cdn.com/20181025/50d3066b2e3ad266a43b78c6c5c43363.jpg)
+![]( https://uploads.tapatalk-cdn.com/20181025/11c335e05a1d554a8a7242f944a54599.jpg)
