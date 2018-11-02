@@ -34,8 +34,6 @@ Auf dieser Seite werden alle Basis-Einstellungen eingestellt.
 | 6     | Pin HC-SR04 Trigger | 12 | Pin des ESP auf dem das TriggerSignal für den HC-SR04 liegt |
 | 7     | Pin HC-SR04 Echo | 13 | Pin des ESP auf dem das EchoSignal für den HC-SR04 liegt |
 | 8     | Adresse OLED1306 | 3C | i2c Adresse des OLED 1306 in hex (ohne 0x), 3C = 0x3C|
-| 9     | externes Javascript | <URL> | Hier kann ein externes Javascript-File angegeben werden welches beim Web-Konfigurationsaufruf geladen wird. Default: https://raw.githubusercontent.com/tobiasfaust/ESP8266_PumpControl/master/javascript.js |
-| 10     | externes CSS | <URL> | Hier kann ein externes CSS-File angegeben werden welches beim Web-Konfigurationsaufruf geladen wird. Default: https://raw.githubusercontent.com/tobiasfaust/ESP8266_PumpControl/master/style.css |
 
 ### Sensor Konfiguration
 Auf dieser Seite wird der Sensor HC-SR04 korrekt eingestellt und auf den Regenwasserspeicher kalibiert. 
