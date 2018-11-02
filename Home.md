@@ -2,7 +2,7 @@
 
 ## Bewässerungssteuerung für ein Hauswasserwerk sowie automatisierter Umschaltung bei leerer Zisterne auf Trinkwasser
 
-Entwicklung ist im Betatstatus. Bugs können noch auftreten
+Entwicklung abgeschlossen. Bugs bitte als Issue melden
 
 ## Features
 * Steuerung beliebig viele Ventile/Relais über Kaskadierung von PCF8574 Controllern
