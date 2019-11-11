@@ -11,8 +11,9 @@
     - [Anschluss einer analogen Messeinheit](Anschluss-einer-analogen-Messeinheit)
 1. Konfiguration
     1. [Start und Einbindung ins lokale WiFi](Start-und-Einbindung-ins-lokale-WiFi)
-    1. Definition/Verschlüsserung der Portnummern
+    1. [Definition/Verschlüsserung der Portnummern](Definition-Verschlüsserung-der-Portnummern)
     1. [BasisKonfiguration](BasisKonfiguration)
-    1. Konfiguration der Ventile
-    1. Konfiguration eines Sensors
+    1. [Konfiguration der Ventile](Konfiguration-der-Ventile)
+    1. [Konfiguration eines Sensors](Konfiguration-eines-Sensors)
     1. Aufbau von Relationen
+1. [Steuerung via MQTT](Steuerung-via-MQTT)
