@@ -24,10 +24,10 @@ Da kann folgender Konverter verwendet werden. Dieser ist zb. bei [AliExpress](ht
 
 Dieser Konverter  benötigt 24VDC. Das bedeutet das ein BoostKonverter zur Stromversorgung benötigt wird. Da für den ESP8255 bereits 5VDV verfügbar sind, kann folgender BootKonverter verwendet werden (erhältlich bei [AliExpress](https://www.aliexpress.com/item/MT3608-DC-DC-Inverter-Boost-Converter-Voltage-Step-Up-Adjustable-Power-Step-up-Supply-Module-2A/32833505298.html)).
 
-[https://github.com/tobiasfaust/ESP8266_PumpControl/blob/dev/wiki/boostconverter.png](BoostKonverter)
+![BoostKonverter](https://github.com/tobiasfaust/ESP8266_PumpControl/blob/dev/wiki/boostconverter.png)
 
 Alles zusammen in einem Schaltplan sieht es final folgendermassen aus:
 
-[https://github.com/tobiasfaust/ESP8266_PumpControl/blob/dev/wiki/circuit_Levelsensor.JPG](Final Circuit)
+![Final Circuit](https://github.com/tobiasfaust/ESP8266_PumpControl/blob/dev/wiki/circuit_Levelsensor.JPG)
 
 Wichtig ist, das das im Kabel des Levelsensors befindliche Luftrürchen zum Druckausgleich nicht verstopft wird und dementsprechend sorgsam offen bleiben muss.
