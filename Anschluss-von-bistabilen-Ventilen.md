@@ -8,7 +8,7 @@ Es gibt diverse Ausführen dieser Ventile die verschiedene Spannungen benötigen
 Um diese Ventile nun hardwareseitig an den ESP8266 anzuschließen bestehen die folgende 2 Möglichkeiten.
 
 ### Einsatz von TB6612FNG Controllern
-Dieser Controller kann per i2C Bus angesteuert werden. Bis zu 4 Controller sind parallel möglich. Pro Controller können 2 Ventile versorgt werden.
+Dieser Controller kann per i2C Bus angesteuert werden. Bis zu 4 Controller sind parallel möglich. Pro Controller können 2 Ventile versorgt werden. Empfohlen ist auch [diese Seite](https://tronixlabs.com.au/esp8266/wemos-esp8266/wemos-d1-mini-motor-shield-tb6612fng-australia/).
 
 [[images/TB6612FNG.jpg]]
 
