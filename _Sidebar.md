@@ -17,3 +17,4 @@
     1. [Konfiguration eines Sensors](Konfiguration-eines-Sensors)
     1. Aufbau von Relationen
 1. [Steuerung via MQTT](Steuerung-via-MQTT)
+1. [Beispiele zum Aufbau](Beispiele-zum-Aufbau)
