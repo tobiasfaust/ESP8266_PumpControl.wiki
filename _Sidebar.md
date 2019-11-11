@@ -3,7 +3,7 @@
 # Release V2
 1. [Überblick](Home)
 1. Aufbau der Hardware
-    - [Anschluss-von-i2C-PCF8574-Controllern](Anschluss von i2C PCF8574 Controllern)
+    - [Anschluss von i2C PCF8574 Controllern](Anschluss-von-i2C-PCF8574-Controllern)
     - Anschluss von i2C TB6612FNG Controllern
     - [Anschluss von Gardena 9V Impulsventilen](Anschluss-von-Gardena-9V-Impulsventilen)
     - Anschluss eines SSD1306 OLED Displays
