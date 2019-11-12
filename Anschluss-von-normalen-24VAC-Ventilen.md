@@ -18,7 +18,7 @@ Benötigt man nur ein Ventil sowie einen ESP8266 Wemos D1 Mini, so kann das dazu
 Im nächsten Schritt wird das/die Ventil(e) angeschlossen. Hierfür benötigt man wie bereits erwähnt einen Trafo mit 24 Volt Wechselstrom. Dazu können Hutschienennetzteile oder Steckernetzteile verwendet werden. 
 Bei Wechselstrom gibt es keinen Plus oder Minus Pol, somit muss bei der verkabelung mit dem Ventil nicht auf die Polung geachtet werden. Damit das Venitl nun über das Relais geschaltet werden kann, muss eine Phase an der C Klemme des Relais anschließen. Nun bleiben noch zwei Klemmen am Relais übrig. NC und NO.
 
-**NC steht für „normally closed“**. Im Ruhezustand ist der Stromkreis geschlossen.
+**NC steht für „normally closed“**. Im Ruhezustand ist der Stromkreis geschlossen.<br>
 **NO steht für „normally open“**. Im Ruhezustand ist der Stromkreis geöffnet, bzw. unterbrochen.
 
 Für unseren Fall soll der Stromkreis im Ruhezustand unterbrochen sein, da sonst ständig Wasser fließen würde. Also wird eines der 2 Kabel des Ventils an der NO Klemme angeschlossen. Die 2. Phase aus dem 24 Volt Trafo und das übrige Kabel des Ventils können direkt miteinander verbunden werden. Die Verkabelung über den NO sorgt zusätzlich dafür, dass im Falle eines Stromausfalls alle Ventile geschlossen werden.
