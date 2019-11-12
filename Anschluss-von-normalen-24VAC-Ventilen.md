@@ -1,4 +1,4 @@
-<img align="right" width="200" height="200" src="../images/pcf8574.jpg">
+<img align="right" width="200" height="200" src="images/pcf8574.jpg">
 <p align="left">Um "normale" Bewässerungsventile (24VAC) anzuschließen, können Wemos Relais über die internen GPIOS genutzt werden. Möchte man mehr als 4 Ventile verwenden, können über kaskadierende PCF8574 Controller bis zu 64 Standardventile angeschlossen werden.
 Wird mehr als ein Controller verwendet muss beachtet werden, jedem Controller über die OnBoard-Jumper eine eindeutige ID einzustellen.</p>
 
