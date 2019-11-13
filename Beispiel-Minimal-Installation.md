@@ -18,6 +18,18 @@ Die folgenden Abbildungen zeigt eine beispielhafte Konfiguration. Hierzu wird vo
 * wir haben kein Trinkwasser Bypass
 * wir haben keinen Sensor
 
+### Startseite mit Statusübersicht
+[[images/examples/simple/page_status.jpg]]
+### Basiseinstellungen
+[[images/examples/simple/page_basics.jpg]]
+### Einstellungen für den optionalen Sensor
+[[images/examples/simple/page_sensor.jpg]]
+### Einstellungen der Ventile
+[[images/examples/simple/page_valve.jpg]]
+### Einstellungen zu optionalen Relationen
+[[images/examples/simple/page_relations.jpg]]
+
+### erster Test
 Wenn alles korrekt eingerichtet ist, öffnen wir das Ventil für 10 Sekunden per MQTT Message (siehe Links: MQTT Desktop Client)
 
     PumpControl/Ventil1/on-for-timer 10
@@ -37,5 +49,4 @@ nach Ablauf der 10 Sekunden sollte das Ventil wieder selbständig schließen und
 - [x] [1-Kanal Relais Shield für Arduino D1 Mini WiFi](https://www.amazon.de/DollaTek-1-Kanal-Relais-Arduino-Entwicklungsboard/dp/B07DK1FZF9/)
 - [x] [AC - AC 24V Steckernetzteil 5,5mm Hohlstecker Wechselspannung Netzteil Trafo (Ampere: 1A) (24V/500mA)](https://www.amazon.de/AC-Steckernetzteil-Hohlstecker-Wechselspannung-Netzteil/dp/B07GT4WY1N/)
 - [x] [Hunter Magnetventil PGV-101-mmB](https://www.amazon.de/Hunter-PGV-101-Magnetventil-PGV-101-mmB/dp/B001P0ESSE/)
-
 - [x] [MQTT Desktop Client](https://mqttfx.jensd.de)
