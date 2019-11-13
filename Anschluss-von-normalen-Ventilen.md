@@ -1,6 +1,7 @@
 <img align="right" width="200" height="200" src="images/pcf8574.jpg">
-<p align="left">Um "normale" Bewässerungsventile (24VAC) anzuschließen, können Wemos Relais über die internen GPIOS genutzt werden. Möchte man mehr als 4 Ventile verwenden, können über kaskadierende PCF8574 Controller bis zu 64 Standardventile angeschlossen werden.
-Wird mehr als ein Controller verwendet muss beachtet werden, jedem Controller über die OnBoard-Jumper eine eindeutige ID einzustellen.</p>
+Um "normale" Bewässerungsventile anzuschließen, können Wemos Relais über die internen GPIOS genutzt werden. Möchte man mehr als 4 Ventile verwenden, können über kaskadierende PCF8574 Controller bis zu 64 Standardventile angeschlossen werden. Wird mehr als ein Controller verwendet muss beachtet werden, jedem Controller über die OnBoard-Jumper eine eindeutige ID einzustellen.
+Normale Ventile sind solche, die mit einem Dauerstrom öffnen und ansonsten geschlossen sind (siehe auch im Abschnitt "Verkabelung"). Diese gibt es in verschiedensten Ausführungen, 5VDC, 12VDC aber am verbreitesten sind 24VAC wie zb. die 24V Version von Gardena oder Hunter.
+Nachfolgend wird auf die 24VAC VErsion eingegangen, es kann aber auch stattdess jede andere VErsion verwendnet werden.
 
 ### Hardware vorbereiten
 im ersten Schritt müssen alle Komponenten korrekt miteinander verbunden werden. Es gibt zwei Stromkreise – 5 Volt Gleichstrom (VDC) und 24 Volt Wechselstrom (VAC). Der 5 VDC Stromkreis versorgt die Relais und den NodeMCU mit Strom. Der 24VAC Stromkreis (mit einem Trafo von 230 Volt auf 24 Volt Wechselstrom reduziert) versorgt die Magnetventile mit Strom. Es können mit diesem Trafo alle Magentventile benutzt werden, die mit 24VAC angesteuert werden. In der Regel benötigt jedes Ventil knapp 500mA. Für 2 gleichzeitig geöffnete Ventile muss also ein Netzteil mit mindestens 1000mA beschafft werden.
@@ -11,7 +12,7 @@ Das Relais benötigt wie der NodeMCU 5 Volt Gleichstrom. Aus diesem Grund schlie
 
 Wurde der oben angesprochene PortExtender PCF8574 genutzt, so muss dieser entsprechend seiner Beschriftung noch an den i2c-Bus der NodeMCU sowie mit der Stiftleiste 1:1 an das Relaisboard angeschlossen werden.
 Nutzt man keinen PortExtender, so kann das Relaus direkt an einen freien GPIO der NodeMCU (zb. D5) verbunden werden.
-Benötigt man nur ein Ventil sowie einen ESP8266 Wemos D1 Mini, so kann das dazu passende Wemos RelaisBoard direkt aufgesteckt werden. Das Relais ist dann an D5 verbunden. (siehe auch das MinimalBeispiel)
+Benötigt man nur ein Ventil sowie einen ESP8266 Wemos D1 Mini, so kann das dazu passende Wemos RelaisBoard direkt aufgesteckt werden. Das Relais ist dann an D5 verbunden. (siehe auch das [MinimalBeispiel](Beispiel-Minimal-Installation))
 
 ### Ventile anschließen
 
