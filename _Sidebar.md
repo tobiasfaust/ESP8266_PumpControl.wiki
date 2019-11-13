@@ -3,7 +3,7 @@
 # Release V2
 1. [Überblick](Home)
 1. Aufbau der Hardware
-    - [Anschluss von normalen 24VAC Ventilen](Anschluss-von-normalen-24VAC-Ventilen)
+    - [Anschluss von normalen Ventilen](Anschluss-von-normalen-Ventilen)
     - [Anschluss von bistabilen Ventilen](Anschluss-von-bistabilen-Ventilen)
     - [Anschluss von Gardena 9V Impulsventilen](Anschluss-von-Gardena-9V-Impulsventilen)
     - [Anschluss eines SSD1306 OLED-Displays](Anschluss-eines-SSD1306-OLED-Displays)
