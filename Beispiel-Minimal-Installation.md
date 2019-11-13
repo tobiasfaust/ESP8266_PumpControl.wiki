@@ -20,17 +20,17 @@ Die folgenden Abbildungen zeigt eine beispielhafte Konfiguration. Hierzu wird vo
 
 Wenn alles korrekt eingerichtet ist, öffnen wir das Ventil für 10 Sekunden per MQTT Message (siehe Links: MQTT Desktop Client)
 
-> PumpControl/Ventil1/on-for-timer 10
+    PumpControl/Ventil1/on-for-timer 10
 
 Falls man vorher auf das Topic "PumpControl/#" im MQTT subscribed hat, müsste man nun folgende Statusmessages im MQTT sehen
 
-> PumpControl/Ventil1/state 1
-> PumpControl/Ventil1/Threads 1
+    PumpControl/Ventil1/state 1
+    PumpControl/Ventil1/Threads 1
 
 nach Ablauf der 10 Sekunden sollte das Ventil wieder selbständig schließen und folgende Messges im MQTT zu sehen sein:
 
-> PumpControl/Ventil1/state 0
-> PumpControl/Ventil1/Threads 0
+    PumpControl/Ventil1/state 0
+    PumpControl/Ventil1/Threads 0
 
 ### Links: 
 - [x] [ESP8266 ESP-12 D1 Mini-Modul NodeMcu Lua WIFI Development Board Micro](https://www.amazon.de/Mini-Modul-Development-Basierend-ESP-8266EX-Digital-Pin/dp/B07JD5TDVC/)
