@@ -19,4 +19,4 @@
 1. [Steuerung via MQTT](Steuerung-via-MQTT)
 1. [Beispiele zum Aufbau](Beispiele-zum-Aufbau)
     - [Beispiel Minimal Installation](Beispiel-Minimal-Installation)
-    - Beispiel einer Ringleitung mit separierten Zonen
+    - [Beispiel einer Ringleitung mit separierten Zonen](Beispiel-Ringleitung)
