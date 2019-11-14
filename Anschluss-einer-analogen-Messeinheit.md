@@ -2,6 +2,8 @@ Zur Messung des Füllstandes der Zisterne/Regenwassertonne kann folgender Sensor
 
 [[images/levelsensor.jpg]]
 
+Dieser Sensor wird im Tank bis zum Boden versenkt und misst die Füllhöhe anhand des Differenzdrucks. Deshalb ist es wichtig, das das im Kabel des Levelsensors befindliche Luftröhrchen zum Druckausgleich nicht verstopft wird und dementsprechend sorgsam offen bleiben muss.
+
 Die Spezifikationen sehen gut aus, es gibt Versionen von 0-1m bis zu 0-10m Wasserstand. Dieser ist zb. bei [AliExpress](https://de.aliexpress.com/item/32861308733.html) verhältlich. Hier ein Beispiel für einen 0-5m Sensor:
 
 * Range: **0-5m** H2O/50kPa;
@@ -29,5 +31,3 @@ Dieser Konverter  benötigt 24VDC. Das bedeutet das ein BoostKonverter zur Strom
 Alles zusammen in einem Schaltplan sieht es final folgendermassen aus:
 
 [[images/circuit_Levelsensor.JPG]]
-
-Wichtig ist, das das im Kabel des Levelsensors befindliche Luftrürchen zum Druckausgleich nicht verstopft wird und dementsprechend sorgsam offen bleiben muss.
