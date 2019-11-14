@@ -20,7 +20,7 @@ Die Spezifikationen sehen gut aus, es gibt Versionen von 0-1m bis zu 0-10m Wasse
 * Explosion-proof Type: Exia II CT6;
 
 Da dieser Sensor das analoge Signal über 4-20mA ausgibt wird ein Konverter benötigt um das Signal in ein 0-3V Signal zu wandeln.
-Da kann folgender Konverter verwendet werden. Dieser ist zb. bei [AliExpress](https://www.aliexpress.com/item/Current-To-Voltage-Module-4-20MA-To-0-5V-Linear-Transformation-Transmitter-Module/32279199914.html) erhältlich.
+Da kann folgender Konverter verwendet werden. Dieser ist zb. bei [AliExpress](https://www.aliexpress.com/item/Current-To-Voltage-Module-4-20MA-To-0-5V-Linear-Transformation-Transmitter-Module/32279199914.html) erhältlich. Muss man diese 0-5V noch weiter reduzieren, so muss ein weiterer Wiederstand in Reihe verwendet werden. ([Beispiel](https://lazyzero.de/elektronik/esp8266/wemos_d1_mini_a0/start))
 
 [[images/4-20ma_converter.jpg]]
 
