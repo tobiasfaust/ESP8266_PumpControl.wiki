@@ -1,12 +1,13 @@
 Auf dieser Seite wird ein optionaler Sensor eingestellt und auf den Regenwasserspeicher kalibiert. 
 
-Als erstes muss sich für den Typ des Sensors entschieden werden.
+Als erstes muss sich für einen von 3 möglichen Sensortypen entschieden werden:
 
 | LfdNr | Name                  | Beschreibung                                         |
 | :---: | :---:                 | :---                                                 |
 | 1     | kein Sensor           | Es soll kein Sensor verwendet werden |
 | 2     | analoger Sensor       | Es soll ein analoger Sensor verwendet werden |
 | 3     | HCSR-04 Sensor        | Es soll der Ultraschallsensor HCSR-04 verwendet werden |
+| 4     | externer MQTT Sensor  | Die Sensordaten sollen aus einem vorhanden MQTT Topic genutzt werden|
 
 Wird ein analoger Sensor ausgewählt, so müssen nun folgende Daten eingegeben werden:
 
@@ -24,6 +25,12 @@ Wird der HCSR_04 Sensor verwendet, so müssen folgende zusätzliche Daten angege
 | 2     | Pin HC-SR04 Echo      | 13         | Pin des ESP auf dem das EchoSignal für den HC-SR04 liegt |
 | 3     | Abstand Sensor max    | 110        | Maximaler Abstand vom Sensor zum Boden des Regenspeichers wenn er leer ist. |
 | 4     | Abstand Sensor min    | 5          | Kleinster Abstand vom Sensor zur Wasseroberfläche wenn der Regenspeichers komplett gefüllt ist. Der Sensormuss mindestens 3 cm Abstand zur Wasseroberfläche haben, ansonsten wird die Messung fehlerhaft|
+
+Soll ein externer Sensor verwendet werden, so wird ein MQTT Topic abonniert welches einen Wert in Prozent im Wertebereich 0..100 enthält.  Das Prozentzeichen darf nicht mit enthalten sein.
+
+| LfdNr | Name                  | Bsp. Value | Beschreibung                                         |
+| :---: | :---:                 | :---:      | :---                                                 |
+| 1     | MQTT Topic des externen Sensors  | 12         | Angabe des vollständigen Topics.|
 
 Zusäzlich kann zum Schluss noch ein optionaler Trinkwasser-Bypass konfiguriert werden. Hierzu ist es notwendig, das dieser bereits in der Ventilkonfiguration fertig konfiguriert ist.
 
