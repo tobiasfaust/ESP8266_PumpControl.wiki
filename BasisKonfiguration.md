@@ -15,5 +15,5 @@ Auf dieser Seite werden alle Grundeinstellungen getätigt. Diese sind für eine 
 
 ### Anmerkungen zum Trinkwasser Bypass 
 Es gibt die Möglichkeit einen Trinkwasserbypass zu konfigurieren falls der Regenspeicher leer ist bzw die eingestellte Füllstandsuntergrenze erreicht hat um dann auf Trinkwasser oder eine andere alternative Quelle umzustellen.
-Dazu wird an diesem Port natürlich kein klassisches Magnetventil sondern in 3Wegeventil angeschlossen. Damit der Umschaltprozess funktioniert muss natürlich ein Sensor konfiguriert sein der die Füllhöhe des Regenspeichers kontinuierlich misst. 
-In dem Beispiel der [Ringleitung](Beispiel-Ringleitung)ist in der Illustration ein solches 3Wegeventil enthalten
+Dazu wird an diesem Port natürlich kein klassisches Magnetventil sondern in 3Wegeventil angeschlossen. Damit der Umschaltprozess funktioniert muss ein Sensor konfiguriert sein der die Füllhöhe des Regenspeichers kontinuierlich misst. 
+In dem Beispiel der [Ringleitung](Beispiel-Ringleitung) ist in der Illustration ein solches 3Wegeventil enthalten
