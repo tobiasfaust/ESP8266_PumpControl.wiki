@@ -1,4 +1,4 @@
-Diese Seite beschreibt, wie die angeschlossenen Ventile definiert und konfiguriert werden. Durch den Einsatz mehrerer Controller können so bis zu 85 Ventile an einem ESP angesteuert werden.
+Diese Seite beschreibt, wie die angeschlossenen Ventile definiert werden. Durch den Einsatz mehrerer Controller können so bis zu 85 Ventile an einem ESP angesteuert werden.
 Jedes Ventil ist an einem bestimmten Controller über eine eigene und eindeutige Portnummer angeschlossen. Jeder Hardwaretyp hat einen eigenen Nummernkreis. Die Angabe der Portnummer gestaltet sich wie folgt:
 
 ### Nutzung eines TB6612FNG Controller
