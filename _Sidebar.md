@@ -16,7 +16,7 @@
     - [Definition/Verschlüsserung der Portnummern](Definition-Verschlüsserung-der-Portnummern)
     - [Konfiguration der Ventile](Konfiguration-der-Ventile)
     - [Konfiguration eines Sensors](Konfiguration-eines-Sensors)
-    - Aufbau von Relationen
+    - [Aufbau von Relationen](Aufbau-von-Relationen)
 1. [Steuerung via MQTT](Steuerung-via-MQTT)
 1. [Beispiele zum Aufbau](Beispiele-zum-Aufbau)
     - [Beispiel Minimal Installation](Beispiel-Minimal-Installation)
