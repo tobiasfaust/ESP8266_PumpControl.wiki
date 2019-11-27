@@ -1,6 +1,7 @@
-Jedes Ventil benötigt eine eigene und eindeutige Portnummer. Diese Nummer spiegelt die verwendete Hardware wider. Jeder Hardwaretyp hat einen eigenen Nummernkreis. Die Angabe der Portnummer gestaltet sich wie folgt:
+Diese Seite beschreibt, wie die angeschlossenen Ventile definiert und konfiguriert werden. Durch den Einsatz mehrerer Controller können so bis zu 85 Ventile an einem ESP angesteuert werden.
+Jedes Ventil ist an einem bestimmten Controller über eine eigene und eindeutige Portnummer angeschlossen. Jeder Hardwaretyp hat einen eigenen Nummernkreis. Die Angabe der Portnummer gestaltet sich wie folgt:
 
-### TB6612FNG Controller
+### Nutzung eines TB6612FNG Controller
 Hier müssen ggf. die Lötbrücken auf der Rückseite gesetzt werden.
 
 [[images/TB6612FNG.jpg]]
@@ -13,7 +14,7 @@ Hier müssen ggf. die Lötbrücken auf der Rückseite gesetzt werden.
 | ''0''| ''0''| 0x30 (Default)| 16, 17|
 
 
-### PCF8574A Controller:
+### Nutzung von PCF8574A Controllern:
 Dieser Controller ist einfach mittels Jumper einzustellen
 
 [[images/pcf8574.jpg]]
@@ -32,7 +33,7 @@ Dieser Controller ist einfach mittels Jumper einzustellen
 
 
 
-### Die internen ESP8266 GPIO Ports
+### Nutzung der internen ESP8266 GPIO Ports
 
 | GPIO | Name | Port |
 | :---: | :---: | :---: |
@@ -47,3 +48,6 @@ Dieser Controller ist einfach mittels Jumper einzustellen
 | 14    | D5    | 214   |
 | 15    | D8    | 215   |
 | 16    | D0    | 216   |
+
+### Beispiel
+Wurden 2 normale 24VAC Ventile an einem unverändertem PCF8574 Controllerboard an dessen Pins 1 und 2 über entsprechende Relais angeschlossen, so müssen diese Ventile hier mit 65 bzw 66 konfiguriert werden.
