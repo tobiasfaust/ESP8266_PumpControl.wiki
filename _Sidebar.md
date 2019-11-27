@@ -12,8 +12,8 @@
 1. Konfiguration
     - [den Sketch bauen](Sketch-bauen)
     - [Start und Einbindung ins lokale WiFi](Start-und-Einbindung-ins-lokale-WiFi)
-    - [Definition/Verschlüsserung der Portnummern](Definition-Verschlüsserung-der-Portnummern)
     - [BasisKonfiguration](BasisKonfiguration)
+    - [Definition/Verschlüsserung der Portnummern](Definition-Verschlüsserung-der-Portnummern)
     - [Konfiguration der Ventile](Konfiguration-der-Ventile)
     - [Konfiguration eines Sensors](Konfiguration-eines-Sensors)
     - Aufbau von Relationen
