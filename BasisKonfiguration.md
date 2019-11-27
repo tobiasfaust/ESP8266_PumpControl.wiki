@@ -10,8 +10,8 @@ Auf dieser Seite werden alle Grundeinstellungen getätigt. Diese sind für eine 
 |6      | Max. parallel| 0..16     | Anzahl der maximalen parallel geöffneten Ventile. Die Einstellung hängt von der maximalen Durchflussmenge ab um einen minimalen Betriebsdruck an den Bewässerungsaktoren zu gewährleisten. Auswahl 0 bedeutet = deaktiviert|
 | 7     | Aktivierung eines OLED | Ja/Nein | Das OLED ist Optional, siehe auch [Anschluss eines SSD1306 OLED Displays](Anschluss-eines-SSD1306-OLED-Displays)|
 | 8     | Adresse OLED1306 | 3C | i2c Adresse des OLED 1306 in hex (ohne 0x), 3C = 0x3C|
-| 9     | Aktivierung eines Trinkwsser Bypass| |
-| 10    | Trinkwasser Bypass| Auswahl eines bereits konfigurierten Ventils welches als TrinkwasserBypass fungiert|
+| 9     | Aktivierung eines Trinkwsser Bypass| Ja/Nein | |
+| 10    | Trinkwasser Bypass| [Ventil] | Auswahl eines bereits konfigurierten Ventils welches als TrinkwasserBypass fungiert|
 
 ### Anmerkungen zum Trinkwasser Bypass 
 Es gibt die Möglichkeit einen Trinkwasserbypass zu konfigurieren falls der Regenspeicher leer ist bzw die eingestellte Füllstandsuntergrenze erreicht hat um dann auf Trinkwasser oder eine andere alternative Quelle umzustellen.
