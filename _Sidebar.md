@@ -9,8 +9,8 @@
     - [Anschluss eines SSD1306 OLED-Displays](Anschluss-eines-SSD1306-OLED-Displays)
     - [Anschluss eines Ultraschallsensors](Anschluss-eines-Ultraschallsensors)
     - [Anschluss einer analogen Messeinheit](Anschluss-einer-analogen-Messeinheit)
-1. [den Sketch bauen](Sketch-bauen)
 1. Konfiguration
+    - [den Sketch bauen](Sketch-bauen)
     - [Start und Einbindung ins lokale WiFi](Start-und-Einbindung-ins-lokale-WiFi)
     - [Definition/Verschlüsserung der Portnummern](Definition-Verschlüsserung-der-Portnummern)
     - [BasisKonfiguration](BasisKonfiguration)
