@@ -1,5 +1,7 @@
 Auf dieser Seite wird ein optionaler Sensor eingestellt und auf den Regenwasserspeicher kalibiert. 
 
+[[images/examples/simple/page_sensor.jpg]]
+
 Als erstes muss sich für einen von 3 möglichen Sensortypen entschieden werden:
 
 | LfdNr | Name                  | Beschreibung                                         |
