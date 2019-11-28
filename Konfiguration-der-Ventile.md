@@ -1,4 +1,7 @@
-Auf dieser Seite werden alle verfügbaren Ventile erstellt sowie aktiviert/deaktiviert, mit einem MQTT Substring versehen auf welches jedes Ventil individuell regaieren soll sowie die dazugehörige Ventil-Portadresse eingestellt
+Auf dieser Seite werden alle verfügbaren Ventile erstellt sowie aktiviert/deaktiviert, mit einem MQTT Substring versehen auf welches jedes Ventil individuell regaieren soll sowie die dazugehörige Ventil-Portadresse eingestellt.
+
+[[images/examples/simple/page_valve.jpg]]
+
 Folgende Daten müssen pro Ventildefinition eingetragen werden:
 
 | LfdNr | Name   | Beispiel        | LangBeschreibung |
