@@ -19,12 +19,12 @@ Im [einfachsten Fall](Beispiel-Minimal-Installation) benötigt man aber nur ein 
 
 ### Advanced Features für komplexere Bewässerungsstrukturen
 Werden komplexere Bewässerungsstrukturen benötigt bei denen Angängigkeiten von Ventilen bestehen, so können diese ebenfalls als sogenannte "Relationen" in der Weboberfläche konfiguriert werden.
-Als Beispiel sei eine oder mehrere verlegte Ringleitungen genannt bei dem jede Ringleitung ein MasterVentil besitzt welche die Wasserzufuhr des gesamtes (Teil-)Ringes aktiviert. An den einzelnen Bewässerungsstellen sitzen Ventile (mit eigener ESP-Steuerung) die kleinere Bereiche bewässern. Hierzu wittmet sich eine eigene WiKi Seite. 
+Als Beispiel sei eine oder mehrere verlegte Ringleitungen genannt bei dem jede Ringleitung ein HauptAbsperrVentil besitzt welche die Wasserzufuhr des gesamtes (Teil-)Ringes (de)aktiviert. An den einzelnen Bewässerungsstellen sitzen Ventile (mit eigener ESP-Steuerung) die kleinere Bereiche bewässern. Hierzu wittmet sich eine [eigene WiKi Seite](Beispiel-Ringleitung). 
 
 ### Die folgende Hardware wird unterstützt:
 * bis zu 8x i2C PCF8574 Controller (also maximal 64 Ventile)
-* Ansteuerung der Ventile direkt über interne GPIOs
-* bis zu 4x i2C TB6612FNG Motordriver für bistabile Ventile
-* Ultraschallsensor HCS-SR04
-* Analoge Messeinheit
+* Ansteuerung der Ventile direkt über interne GPIOs 
+* bis zu 4x i2C TB6612FNG Motordriver für bistabile Ventile (also maximal 8 Ventile)
+* Ultraschallsensor HCS-SR04 zur Füllstandsmessung
+* Analoge Messeinheit zur Füllstandsmessung
 * i2C OLED Display SSD1306
