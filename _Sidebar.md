@@ -14,7 +14,7 @@
     - [Start und Einbindung ins lokale WiFi](Start-und-Einbindung-ins-lokale-WiFi)
     - [BasisKonfiguration](BasisKonfiguration)
     - [Konfiguration eines Sensors](Konfiguration-eines-Sensors)
-    - [Definition/Verschlüsserung der Portnummern](Definition-Verschlüsserung-der-Portnummern)
+    - [Definition/Verschlüsselung der Portnummern](Definition-Verschlüsserung-der-Portnummern)
     - [Konfiguration der Ventile](Konfiguration-der-Ventile)
     - [Aufbau von Relationen](Aufbau-von-Relationen)
 1. [Steuerung via MQTT](Steuerung-via-MQTT)
