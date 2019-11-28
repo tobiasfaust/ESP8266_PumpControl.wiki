@@ -1,6 +1,6 @@
 Auf dieser Seite werden alle Grundeinstellungen getätigt. Diese sind für eine Minimalinstalltion zwingend notwendig.
 
-[[images/examples/simple/page_status.jpg]]
+[[images/examples/simple/page_basics.jpg]]
 
 | LfdNr | Einstellung | Bsp. Value | Beschreibung                               |
 | :---: | :---:       | :---:      | :---                                       |
