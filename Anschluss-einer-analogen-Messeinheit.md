@@ -1,4 +1,4 @@
-Die Inspiration zur Verwendung dieses Sensors kam aus dem [FHEM-Forum](https://forum.fhem.de/index.php/topic,93645.0.html) (Dank an Billy) sowie die [dort referenzierte Vorarbeit](http://www.davidhunt.ie/4-20ma-level-sensor-for-kerosene-tank/).
+Die Inspiration zur Verwendung dieses Sensors kam aus dem [FHEM-Forum](https://forum.fhem.de/index.php/topic,93308.0.html) (Dank an Billy) sowie die [dort referenzierte Vorarbeit](http://www.davidhunt.ie/4-20ma-level-sensor-for-kerosene-tank/).
 
 Zur Messung des Füllstandes der Zisterne/Regenwassertonne kann folgender Sensor verwendet werden. 
 
