@@ -5,3 +5,5 @@ Nach dem Connect befindet sich der Login Screen unter: http://192.168.4.1 zur Au
 [[images/wifimanager.png]]
 
 Nach erfolgreichem Verbinden im WLAN Netzwerk kann die zugeordnete IP im Router ermittelt werden. Mit dieser IP-Adresse kann nun auf die Weboberfläche des ESP´s zugegriffen werden.
+
+[[images/examples/simple/page_status.jpg]]
