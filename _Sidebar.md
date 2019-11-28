@@ -18,6 +18,7 @@
     - [Konfiguration der Ventile](Konfiguration-der-Ventile)
     - [Aufbau von Relationen](Aufbau-von-Relationen)
 1. [Steuerung via MQTT](Steuerung-via-MQTT)
+1. [Integration in FHEM](Integration-FHEM)
 1. [Beispiele zum Aufbau](Beispiele-zum-Aufbau)
     - [Beispiel Minimal Installation](Beispiel-Minimal-Installation)
     - [Beispiel einer Ringleitung mit separierten Zonen](Beispiel-Ringleitung)
