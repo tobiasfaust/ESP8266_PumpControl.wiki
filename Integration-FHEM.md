@@ -2,7 +2,7 @@ Nachdem nun der ESP8266 fröhlich seine Daten ins MQTT schiebt muss nun die Steu
 
 Es wird davon ausgegangen das in FHEM bereits ein MQTT Server Device definiert ist.
 * Mosquitto Server via **MQTT** Modul
-* FHEM eigener MQTT Broker via **MQTT_SERVER** Modul
+* oder ein FHEM eigener MQTT Broker via **MQTT_SERVER** Modul
 
 Gehen wir davon aus das der ESP8266 über die Weboberfläche wie folgt konfiguriert wurde:
 * Hostname: PumpControl
