@@ -1,5 +1,7 @@
 Auf dieser Seite werden alle Grundeinstellungen getätigt. Diese sind für eine Minimalinstalltion zwingend notwendig.
 
+[[images/examples/simple/page_status.jpg]]
+
 | LfdNr | Einstellung | Bsp. Value | Beschreibung                               |
 | :---: | :---:       | :---:      | :---                                       |
 | 1     | Gerätename  | PumpControl| Eindeutiger Name dieses Devices. Dieses ist auch gleichzeitig das erste Identitätsmerkmal im MQTT |
