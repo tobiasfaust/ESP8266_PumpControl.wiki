@@ -15,4 +15,4 @@ Folgende Libraries müssen als Zip oder über den LibraryManager installiert wer
 |Grove Motor Driver TB6612FNG|https://github.com/tobiasfaust/Grove_Motor_Driver_TB6612FNG|
 |PCF8574|https://github.com/xreef/PCF8574_library|
 |i2cDetect|https://github.com/tobiasfaust/i2cdetect|
-|Uptime|https://github.com/tobiasfaust/uptime|
+|Uptime|https://github.com/YiannisBourkelis/Uptime-Library|
