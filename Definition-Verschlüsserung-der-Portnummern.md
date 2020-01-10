@@ -1,23 +1,25 @@
 Diese Seite beschreibt, wie die angeschlossenen Ventile definiert werden. Durch den Einsatz mehrerer Controller können so bis zu 85 Ventile an einem ESP angesteuert werden.
 Jedes Ventil ist an einem bestimmten Controller über eine eigene und eindeutige Portnummer angeschlossen. Jeder Hardwaretyp hat einen eigenen Nummernkreis. Die Angabe der Portnummer gestaltet sich wie folgt:
 
-### Nutzung eines TB6612FNG Controller
-Hier müssen ggf. die Lötbrücken auf der Rückseite gesetzt werden.
-
-[[images/TB6612FNG.jpg]]
-
-| AD1   | AD0   | Address| Port range|
-| :---: | :---: | :---: | :---: |
-| ''1''| ''1''| 0x2D| 10, 11|
-| ''1''| ''0''| 0x2E| 12, 13|
-| ''0''| ''1''| 0x2F| 14, 15|
-| ''0''| ''0''| 0x30 (Default)| 16, 17|
-
-
-### Nutzung von PCF8574A Controllern:
+### Nutzung von PCF8574 / PCF8574A Controllern:
 Dieser Controller ist einfach mittels Jumper einzustellen
 
 [[images/pcf8574.jpg]]
+
+**PCF8574**
+
+| A0   | A1   | A2   | Address| Port range|
+| :---: | :---: | :---: | :---: | :---: |
+| ''0''| ''0''| ''0''| 0x20| 1 - 8|
+| ''1''| ''0''| ''0''| 0x21| 9 - 16|
+| ''0''| ''1''| ''0''| 0x22| 17 - 24|
+| ''1''| ''1''| ''0''| 0x23| 25 - 32|
+| ''0''| ''0''| ''1''| 0x24| 33 - 40|
+| ''1''| ''0''| ''1''| 0x25| 41 - 48|
+| ''0''| ''1''| ''1''| 0x26| 49 - 56|
+| ''1''| ''1''| ''1''| 0x27| 57 - 64|
+
+**PCF8574A** 
 
 | A0   | A1   | A2   | Address| Port range|
 | :---: | :---: | :---: | :---: | :---: |
@@ -30,8 +32,17 @@ Dieser Controller ist einfach mittels Jumper einzustellen
 | ''0''| ''1''| ''1''| 0x3E| 113 - 120|
 | ''1''| ''1''| ''1''| 0x3F| 121 - 128|
 
+### Nutzung eines TB6612FNG Controller
+Hier müssen ggf. die Lötbrücken auf der Rückseite gesetzt werden.
 
+[[images/TB6612FNG.jpg]]
 
+| AD1   | AD0   | Address| Port range|
+| :---: | :---: | :---: | :---: |
+| ''1''| ''1''| 0x2D| 130, 131|
+| ''1''| ''0''| 0x2E| 132, 133|
+| ''0''| ''1''| 0x2F| 134, 135|
+| ''0''| ''0''| 0x30 (Default)| 136, 137|
 
 ### Nutzung der internen ESP8266 GPIO Ports
 
