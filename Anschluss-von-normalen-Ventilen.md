@@ -1,5 +1,6 @@
 <img align="right" width="200" height="200" src="images/pcf8574.jpg">
-Um "normale" Bewässerungsventile anzuschließen, können Wemos Relais über die internen GPIOS genutzt werden. Möchte man mehr als 4 Ventile verwenden, können über kaskadierende PCF8574 Controller bis zu 64 Standardventile angeschlossen werden. Wird mehr als ein Controller verwendet muss beachtet werden, jedem Controller über die OnBoard-Jumper eine eindeutige ID einzustellen, siehe dazu [Verlüsselung von Portnummern](Definition-Verschlüsserung-der-Portnummern).
+Um "normale" Bewässerungsventile anzuschließen, können Wemos Relais über die internen GPIOS genutzt werden. Möchte man mehr als 4 Ventile verwenden, können über kaskadierende PCF8574 Controller bis zu 64 Standardventile angeschlossen werden. Wird mehr als ein Controller verwendet muss beachtet werden, jedem Controller über die OnBoard-Jumper eine eindeutige ID einzustellen, siehe dazu im Kapitel "Verschlüsselung von Portnummern".
+
 Normale Ventile sind solche, die mit einem Dauerstrom öffnen und ansonsten geschlossen sind (siehe auch im Abschnitt "Verkabelung"). Diese gibt es in verschiedensten Ausführungen, 5VDC, 12VDC aber am verbreitesten sind 24VAC wie zb. die 24V Version von Gardena oder Hunter.
 Nachfolgend wird auf die 24VAC VErsion eingegangen, es kann aber auch stattdess jede andere VErsion verwendnet werden.
 
