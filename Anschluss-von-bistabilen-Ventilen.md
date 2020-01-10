@@ -15,6 +15,36 @@ Dieser Controller kann per i2C Bus angesteuert werden. Bis zu 4 Controller sind 
 [[images/finalCircuit_TB6612FNG.png]]
 
 ### Einsatz eines H-Bridge für die onBoard GPIOs
-Ebenfalls möglich ist die Nutzung einer H-Bridge über die internen GPIOs des ESP. Hierbei sind aber nur 2 Ventile möglich. Dafür aber sehr simpel die diese H-Bridge als einfache AufsteckPlatine erhältlich ist.
+Ebenfalls möglich ist die Nutzung einer H-Bridge über die internen GPIOs des ESP. Hierbei sind nur 2 Ventile möglich. Dafür aber sehr simpel da diese H-Bridge als einfache AufsteckPlatine erhältlich ist.
 
 [[images/L293D_MotorDriver.jpg]]
+
+**Spezifikationen**
+
+L293D WIFI Motor Drive Expansion Board ESP8266 ESP-12E DEV Motor Drive Shield
+
+1. Motor power (VM): 4.5 ~ 36V
+1. Control power (VIN): 4.5V ~ 9V(10V MAX)
+1. Provide the shorcut connector (short by VM and VIM), thus can use
+1. May use common power source (4.5V~9V) by shorting VM and VIM
+1. Controller Current (Iss):<=60mA (Vi=L), <=(Vi=H);
+1. Motor working current (Io): <=1.2A;
+1. Max power dissipation: 4W(T=90?)?
+1. Control signal input voltage:
+  2.3V<=VIH<=VIN (high) |
+  -0.3V<=VIL<=1.5V (low)
+1. Working temperature: -25? to +125? (non condensing)
+1. Motor Drive: Dual high power H bridge
+1. ESP-12E Dev Kit control port:
+  D1, D3 (motor A)
+  D2, D4 (motor B)
+1. Finishing off the board there is even a nice big ON/OFF power switch and LED power indication.
+
+Über die Ventilkonfiguration müssen die Ports wie folgt eingestellt werden:
+
+|Motor Shield           |NodeMCU DevKit |GPIO|Purpose|PortConfig|
+|:---                   |:---:  |:---:  |:---|:---:|
+|D1 PWMA (Motor A)	|D1	|5	|Speed|port2|
+|D3 DIRA (Motor A)	|D3	|0	|Direction|port1|
+|D2 PWMA (Motor B)	|D2	|4	|Speed|port2|
+|D4 DIRB (Motor B)	|D4	|2	|Direction|port1|
