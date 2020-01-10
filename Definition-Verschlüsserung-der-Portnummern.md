@@ -49,9 +49,9 @@ Hier müssen ggf. die Lötbrücken auf der Rückseite gesetzt werden.
 | GPIO | Name | Port |
 | :---: | :---: | :---: |
 | 0     | D3    | 200   |
-| 1     | D10   | 201   |
+| 1     | TX   | 201   |
 | 2     | D4    | 202   |
-| 3     | D9    | 203   |
+| 3     | RX    | 203   |
 | 4     | D2    | 204   |
 | 5     | D1    | 205   |
 | 12    | D6    | 212   |
