@@ -17,3 +17,4 @@ Die folgenden Informationen werden per MQTT bereitgestellt. Das Topic beginnt im
 | 2     | /Threads   | [0..n]          | nach einem Schaltvorgang| Anzahl der aktuell geöffneten Ventile |
 | 3     | /raw       | integer         | nach einer Messung      | RohDatenWert der Sensor Messung |
 | 4     | /level     | [0..100]        | nach einer Messung      | prozentual umgerechneter Füllstandswert in Prozent|
+| 5     | /IP        | IPv4 Adresse    | nach WiFi Connect       | IP Adresse nach WiFi Connect|
