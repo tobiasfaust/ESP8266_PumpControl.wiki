@@ -50,7 +50,7 @@ setstate DOIF_Bew_Tomaten 2019-07-12 18:54:54 2-treshold-rain 3.0
 </pre>
 
 ## Visualisierung im TabletUI
-<img align="right" width="300" height="200" src="images/examples/FHEMIntegration/tabletui_settings.png">
+<img align="right" width="400" height="200" src="images/examples/FHEMIntegration/tabletui_settings.png">
 Hier ein Beispiel wie eine Visualisierung aussehen könnte. Das Sprinkle Symbol zeigt, ob das Ventil geöffnet/geschlossen ist. Mit einem Druck auf das Symbol wird ein Schaltvorgang (on-for-timer) sofort ausgelöst. Ein weiterer Druck schließt das Ventil vorzeit vor Ablauf des on-for-timers.
 <br><br>
 Die Anzeigen der Bodenfeuchte, des Nährstoffgehaltes und der Batterie zustand beziehen sich auf den eingesetzten Bodenfeuchtesensor, hier ein Bluetooth Xiaomi Plant Sensor.
@@ -61,8 +61,7 @@ Der Schalter für die Automatik aktiviert/deaktivert das DOIF.
 
 [[images/examples/FHEMIntegration/tabletui_anzeige.png]]
 
-Als Erstes muss das Template " **template_garden_sprinkle.html** " definiert werden. Anschließend kann das Template im eigentlichen Code mit Parametern gefüllt verwendet werden.
-
+Als Erstes muss das Template " **template_garden_sprinkle.html** " definiert werden. Dieses kann unverändert, 1:1 übernommen werden. Anschließend kann das Template im eigentlichen TabletUI Code eingebettet und mit Parametern gefüllt verwendet werden.
 
     <div class="hbox">
         <div class="vbox">
@@ -173,7 +172,7 @@ Als Erstes muss das Template " **template_garden_sprinkle.html** " definiert wer
         </div>
       </div>
 
-Derf folgende Codeblock wird dann in die Eigentliche TabletUI Seite aufgenommen. Die Parameter müssen ggf nach den eigenen Namensgebungen angepasst werden.
+Derf folgende Codeblock wird dann in die eigentliche TabletUI Seite aufgenommen. Die Parameter müssen ggf nach den vorherrschenden Namensgebungen angepasst werden.
 
     <li data-row="4" data-col="5" data-sizex="7" data-sizey="1">
       <header>Bewässerung Tomaten</header>
@@ -185,3 +184,13 @@ Derf folgende Codeblock wird dann in die Eigentliche TabletUI Seite aufgenommen.
                        "par_DOIF_Bew":"DOIF_Bew_Tomaten"}'>
       </div>
     </li>
+
+Die Parameter bedeuteten folgendes:
+| Parameter | Bedeutung  | Beispiel | 
+| :--- | :--- | :--- |
+| par_BF_dev                | Das Device des Bodenfeuchtesensors | BF_Tomaten|
+| par_PumpControl_dev       | Das MQTT Device der PumpControl Instanz die das Ventil steuert | PumpControl |
+| par_PumpControl_Ventil_dev| Das in der PunpControl Instanz definierte Subtopic zum Ventil | Ventil3 |
+| par_on-for-timer          | Die on-for-timer Definition zu dem Ventil in der MQTT PumpControl Instanz | valve3-on-for-timer |
+| par_DOIF_Bew              | Das Device des dazugehörigen DOIF´s |DOIF_Bew_Tomaten | 
+
