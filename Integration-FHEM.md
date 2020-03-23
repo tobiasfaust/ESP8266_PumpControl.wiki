@@ -48,3 +48,5 @@ setstate DOIF_Bew_Tomaten 2019-08-31 17:06:16 1-treshold-moisture 25
 setstate DOIF_Bew_Tomaten 2019-08-31 17:06:10 2-treshold-moisture 29
 setstate DOIF_Bew_Tomaten 2019-07-12 18:54:54 2-treshold-rain 3.0
 </pre>
+
+## Präsentation im TabletUI
