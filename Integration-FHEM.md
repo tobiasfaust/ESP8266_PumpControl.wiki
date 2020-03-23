@@ -49,4 +49,139 @@ setstate DOIF_Bew_Tomaten 2019-08-31 17:06:10 2-treshold-moisture 29
 setstate DOIF_Bew_Tomaten 2019-07-12 18:54:54 2-treshold-rain 3.0
 </pre>
 
-## Präsentation im TabletUI
+## Visualisierung im TabletUI
+<img align="right" width="300" height="200" src="images/examples/FHEMIntegration/tabletui_settings.png">
+Hier ein Beispiel wie eine Visualisierung aussehen könnte. Das Sprinkle Symbol zeigt, ob das Ventil geöffnet/geschlossen ist. Mit einem Druck auf das Symbol wird ein Schaltvorgang (on-for-timer) sofort ausgelöst. Ein weiterer Druck schließt das Ventil vorzeit vor Ablauf des on-for-timers.
+<br><br>
+Die Anzeigen der Bodenfeuchte, des Nährstoffgehaltes und der Batterie zustand beziehen sich auf den eingesetzten Bodenfeuchtesensor, hier ein Bluetooth Xiaomi Plant Sensor.
+<br><br>
+Mit dem Settings Symbol ganz  rechts öffnet sich das Settings Menü mit dem man die im Device definierten Userreadings einstellen kann.
+<br><br>
+Der Schalter für die Automatik aktiviert/deaktivert das DOIF.
+
+[[images/examples/FHEMIntegration/tabletui_anzeige.png]]
+
+Als Erstes muss das Template " **template_garden_sprinkle.html** " definiert werden. Anschließend kann das Template im eigentlichen Code mit Parametern gefüllt verwendet werden.
+
+
+    <div class="hbox">
+        <div class="vbox">
+          <div class="large darker thin cell">letztmalig:</div>
+          <div data-type="label" data-device="par_PumpControl_dev"
+               data-get="par_PumpControl_Ventil_dev"
+               class="timestamp">
+          </div>
+        </div>
+        <div class="vbox">
+          <div class="large darker thin cell">Status</div>
+          <div data-type="switch"
+               data-device="par_PumpControl_dev"
+               data-get-on="1"
+               data-get-off="0"
+               data-set-on="[par_DOIF_Bew:0-duration]"
+               data-set-off="1"
+               data-get="par_PumpControl_Ventil_dev"
+               data-set="par_on-for-timer"
+               data-icon="oa-sani_sprinkling">
+          </div>
+        </div>
+        <div class="vbox">
+          <div class="large darker thin cell">aktuelle Feuchte</div>
+          <div data-type="label" data-device="par_BF_dev"
+               data-get="moisture"
+               class="bigger thin orange">
+          </div>
+        </div>
+        <div class="vbox">
+          <div class="large darker thin cell">Nährstoffgehalt</div>
+          <div data-type="label" data-device="par_BF_dev"
+               data-get="fertility"
+               class="bigger thin orange">
+          </div>
+        </div>
+        <div class="vbox">
+          <div class="large darker thin cell" >Automatik:</div>
+          <div data-type="checkbox" data-device="par_DOIF_Bew"
+               data-get="mode"
+               data-get-on="enabled" data-get-off="disabled"
+               data-set-on="enable" data-set-off="disable"
+               class="">
+          </div>
+        </div>
+        <div data-type="symbol" data-device="par_BF_dev" data-get="batteryLevel"
+             data-states='["0","15","25","50","75"]'
+             data-icons='["oa-measure_battery_0","oa-measure_battery_25","oa-measure_battery_50","oa-measure_battery_75","oa-measure_battery_100"]'
+            data-colors='["#ad3333","#ad3333","SeaGreen","SeaGreen","SeaGreen"]'>
+        </div>
+        <div data-type="popup"
+             data-height="260px"
+             data-width="600px"
+             data-mode="fade">
+          <div data-type="push"
+               data-icon="oa-edit_settings"
+               data-background-icon="">
+          </div>
+          <div class="dialog">
+            <header>Settings</header>
+            <div class="hbox"> <div clas="vbox">
+              <div class="large darker thin cell" >mit Bodenfeuchte:</div>
+              <div data-type="spinner"
+                   data-device="par_DOIF_Bew"
+                   data-get="2-treshold-moisture"
+                   data-set="2-treshold-moisture"
+                   data-min="0"
+                   data-max="100"
+                   data-gradient-color='["blue","red"]'
+                  class="bigger thin orange valueonly">
+              </div>
+              <div class="large darker thin cell" >und Regen weniger als (in mm):</div>
+              <div data-type="spinner"
+                   data-device="par_DOIF_Bew"
+                   data-get="2-treshold-rain"
+                   data-set="2-treshold-rain"
+                   data-min="0"
+                   data-max="10"
+                   data-step="0.1"
+                   data-gradient-color='["blue","red"]'
+                   class="bigger thin orange valueonly">
+              </div>
+            </div>
+            <div clas="vbox">
+              <div class="large darker thin cell" >oder Bodenfeuchte:</div>
+              <div data-type="spinner"
+                   data-device="par_DOIF_Bew"
+                   data-get="1-treshold-moisture"
+                   data-set="1-treshold-moisture"
+                   data-min="0"
+                   data-max="100"
+                   data-gradient-color='["blue","red"]'
+                   class="bigger thin orange valueonly">
+              </div>
+              <div class="large darker thin cell" >Dauer in s:</div>
+              <div data-type="spinner"
+                   data-device="par_DOIF_Bew"
+                   data-get="0-duration"
+                   data-set="0-duration"
+                   data-min="0"
+                   data-max="1000"
+                   data-step="60"
+                   data-gradient-color='["blue","red"]'
+                   class="bigger thin orange valueonly">
+              </div>
+            </div></div>
+          </div>
+        </div>
+      </div>
+
+Derf folgende Codeblock wird dann in die Eigentliche TabletUI Seite aufgenommen. Die Parameter müssen ggf nach den eigenen Namensgebungen angepasst werden.
+
+    <li data-row="4" data-col="5" data-sizex="7" data-sizey="1">
+      <header>Bewässerung Tomaten</header>
+      <div data-template="template_garden_sprinkle.html"
+      data-parameter='{"par_BF_dev":"BF_Tomaten",
+                       "par_PumpControl_dev":"PumpControl",
+                       "par_PumpControl_Ventil_dev":"Ventil3",
+                       "par_on-for-timer":"valve3-on-for-timer",
+                       "par_DOIF_Bew":"DOIF_Bew_Tomaten"}'>
+      </div>
+    </li>
