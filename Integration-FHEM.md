@@ -31,10 +31,10 @@ Sobald der eingestellte Bodenfeuchtewert unterschritten wird (hier: 29%) und der
 
 <pre>
 defmod DOIF_Bew_Tomaten DOIF ([BF_Tomaten:moisture]<=[$SELF:2-treshold-moisture,99] and [?AgroWeather:fc0_rain]<=[$SELF:2-treshold-rain,99])
-  (set PumpControl valve3-on-for-timer [$SELF:0-duration])
+  (set PumpControl Ventil1-on-for-timer [$SELF:0-duration])
 DOELSEIF
 ([BF_Tomaten:moisture]<=[$SELF:1-treshold-moisture,99] )
-  (set PumpControl valve3-on-for-timer [$SELF:0-duration])
+  (set PumpControl Ventil1-on-for-timer [$SELF:0-duration])
 DOELSE
 
 attr DOIF_Bew_Tomaten disable 0
@@ -179,8 +179,8 @@ Derf folgende Codeblock wird dann in die eigentliche TabletUI Seite aufgenommen.
       <div data-template="template_garden_sprinkle.html"
       data-parameter='{"par_BF_dev":"BF_Tomaten",
                        "par_PumpControl_dev":"PumpControl",
-                       "par_PumpControl_Ventil_dev":"Ventil3",
-                       "par_on-for-timer":"valve3-on-for-timer",
+                       "par_PumpControl_Ventil_dev":"Ventil1",
+                       "par_on-for-timer":"Ventil1-on-for-timer",
                        "par_DOIF_Bew":"DOIF_Bew_Tomaten"}'>
       </div>
     </li>
@@ -190,7 +190,7 @@ Die Parameter bedeuteten folgendes:
 | :--- | :--- | :--- |
 | par_BF_dev                | Das Device des Bodenfeuchtesensors | BF_Tomaten|
 | par_PumpControl_dev       | Das MQTT Device der PumpControl Instanz die das Ventil steuert | PumpControl |
-| par_PumpControl_Ventil_dev| Das in der PunpControl Instanz definierte Subtopic zum Ventil | Ventil3 |
+| par_PumpControl_Ventil_dev| Das in der PunpControl Instanz definierte Subtopic zum Ventil | Ventil1 |
 | par_on-for-timer          | Die on-for-timer Definition zu dem Ventil in der MQTT PumpControl Instanz | valve3-on-for-timer |
 | par_DOIF_Bew              | Das Device des dazugehörigen DOIF´s |DOIF_Bew_Tomaten | 
 
