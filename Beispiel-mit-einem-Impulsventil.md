@@ -13,9 +13,9 @@ Zuerst muss der ESP ins lokale WiFi eingebunden werden. Siehe dazu [Start und Ei
 
 Die folgenden Abbildungen zeigt eine beispielhafte Konfiguration. Hierzu wird von folgenden Gegebenheiten ausgegangen:
 * Wir nennen den ESP "**PumpControl**"
-* Das Ventil am A Port des Motorshields angebunden
+* Das Ventil ist am A-Port des Motorshields angebunden
 * Wir nennen das Ventil "**Ventil1**"
-* Wir bauen **keine **Abhängigkeiten zu anderen Ventilen ein, deshalb deaktivieren wir die Relation 1 (Relation 1 kann/darf nie gelöscht werden)
+* Wir bauen **keine **Abhängigkeiten zu anderen Ventilen ein, deshalb deaktivieren wir alle Relationen (Relation 1 kann/darf nie gelöscht werden)
 * wir haben kein OLED
 * wir haben kein Trinkwasser Bypass
 * wir haben keinen Sensor
@@ -27,7 +27,7 @@ Die folgenden Abbildungen zeigt eine beispielhafte Konfiguration. Hierzu wird vo
 ### Einstellungen für den optionalen Sensor
 [[images/examples/simple/page_sensor.jpg]]
 ### Einstellungen der Ventile
-[[images/examples/simple/page_valve.jpg]]
+[[images/examples/simpleImpuls/page_valve.JPG]]
 ### Einstellungen zu optionalen Relationen
 [[images/examples/simple/page_relations.jpg]]
 
@@ -47,8 +47,7 @@ nach Ablauf der 10 Sekunden sollte das Ventil wieder selbständig schließen und
     PumpControl/Ventil1/Threads 0
 
 ### Links: 
-- [x] [ESP8266 ESP-12 D1 Mini-Modul NodeMcu Lua WIFI Development Board Micro](https://www.amazon.de/Mini-Modul-Development-Basierend-ESP-8266EX-Digital-Pin/dp/B07JD5TDVC/)
-- [x] [1-Kanal Relais Shield für Arduino D1 Mini WiFi](https://www.amazon.de/DollaTek-1-Kanal-Relais-Arduino-Entwicklungsboard/dp/B07DK1FZF9/)
-- [x] [AC - AC 24V Steckernetzteil 5,5mm Hohlstecker Wechselspannung Netzteil Trafo (Ampere: 1A) (24V/500mA)](https://www.amazon.de/AC-Steckernetzteil-Hohlstecker-Wechselspannung-Netzteil/dp/B07GT4WY1N/)
-- [x] [Hunter Magnetventil PGV-101-mmB](https://www.amazon.de/Hunter-PGV-101-Magnetventil-PGV-101-mmB/dp/B001P0ESSE/)
+- [x] [NodeMCU + Motor Shield Development Kit WiFi ESP-12E ESP8266 ESP 12E for Arduino](https://www.amazon.de/dp/B07LH4JTFM)
+- [x] [Goobay 3-12V Universal-Netzteil mit max. 12W / 1000mA](https://www.amazon.de/dp/B00ESDII6S)
+- [x] [Elektrisches Magnetventil, 3,6 VDC 1/2"Elektromagnetisches Impulsventil Messingmagnetventil Für die Wasserregelung ](https://www.amazon.de/dp/B07ZHDF5QM)
 - [x] [MQTT Desktop Client](https://mqttfx.jensd.de)
