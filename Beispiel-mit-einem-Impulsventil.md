@@ -49,6 +49,12 @@ nach Ablauf der 10 Sekunden sollte das Ventil wieder selbständig schließen und
 ### Finaler Aufbau mit Gehäuse
 Mit einer IP54 100mm Abzweigdose können alle Komponenten spritzwassergeschützt untergebracht werden. Mit jeweils einer Schlauchtülle kann das Ventil an zb. den 1/2" Gardena Verlegeschlauch angeschlossen werden.
 
+<table border="0"><tr>
+<td><img height="300" src="images/BasisImpulsFinal1.jpeg"></td>
+<td><img height="300" src="images/BasisImpulsFinal2.jpeg"></td>
+<td><img height="300" src="images/BasisImpulsFinal3.jpeg"></td>
+</tr></table>
+
 ### Links: 
 - [x] [NodeMCU + Motor Shield Development Kit WiFi ESP-12E ESP8266 ESP 12E for Arduino](https://www.amazon.de/dp/B07LH4JTFM)
 - [x] [Goobay 3-12V Universal-Netzteil mit max. 12W / 1000mA](https://www.amazon.de/dp/B00ESDII6S)
