@@ -46,6 +46,9 @@ nach Ablauf der 10 Sekunden sollte das Ventil wieder selbständig schließen und
     PumpControl/Ventil1/state 0
     PumpControl/Ventil1/Threads 0
 
+### Finaler Aufbau mit Gehäuse
+Mit einer IP54 100mm Abzweigdose können alle Komponenten spritzwassergeschützt untergebracht werden. Mit jeweils einer Schlauchtülle kann das Ventil an zb. den 1/2" Gardena Verlegeschlauch angeschlossen werden.
+
 ### Links: 
 - [x] [NodeMCU + Motor Shield Development Kit WiFi ESP-12E ESP8266 ESP 12E for Arduino](https://www.amazon.de/dp/B07LH4JTFM)
 - [x] [Goobay 3-12V Universal-Netzteil mit max. 12W / 1000mA](https://www.amazon.de/dp/B00ESDII6S)
