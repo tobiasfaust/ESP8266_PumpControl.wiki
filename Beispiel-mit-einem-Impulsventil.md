@@ -51,3 +51,5 @@ nach Ablauf der 10 Sekunden sollte das Ventil wieder selbständig schließen und
 - [x] [Goobay 3-12V Universal-Netzteil mit max. 12W / 1000mA](https://www.amazon.de/dp/B00ESDII6S)
 - [x] [Elektrisches Magnetventil, 3,6 VDC 1/2"Elektromagnetisches Impulsventil Messingmagnetventil Für die Wasserregelung ](https://www.amazon.de/dp/B07ZHDF5QM)
 - [x] [MQTT Desktop Client](https://mqttfx.jensd.de)
+- [x] [PP-Schlauchtülle Überwurfmutter x Tülle 1/2" x 13mm; ArtNr:PF251](https://www.pvc-welt.de/PP-Schlauchtuelle-Ueberwurfmutter-x-Tuelle_3)
+- [x] [Kopp 348804003 Abzweigdose Aufputz-Feuchtraum, ohne Klemmleiste, IP 54, 100 x 100 x 40mm](https://www.amazon.de/dp/B0029ZIXTY)
