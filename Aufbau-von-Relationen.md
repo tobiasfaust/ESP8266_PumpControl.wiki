@@ -9,6 +9,8 @@ Es ist auch denkbar solch ein HauptwasserAbsperrventil vor dem TrinkwasserBypass
 
 [[images/examples/simple/page_relations.jpg]]
 
+Mit dem Schalter **active** kann man einzelne Relationen aktivieren bzw. deaktivieren.
+
 Der Schalter **enable if Bypass** bedeutet, das die Relation nur dann aktiv ist, wenn der Bypass (siehe [[BasisKonfiguration]]) aktiviert wurde und gemäß Füllstand der Zisterne (-> Sensor) unter dem Schwellwert ist. Ist der Bypass generell nicht aktiviert, so hat dieser Schalter keine Bedeutung/Auswirkung.
 <br>
 Damit kann man z.b. an den Trinkwasser Bypass ein Absperrventil davor setzen damit diese nicht permanent unter Druck steht sodern nur, wenn auch die Zisterne leer ist UND bewässert werden soll.
