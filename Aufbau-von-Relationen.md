@@ -18,4 +18,4 @@ In dem Screenshot Beispiel bedeutet das:
 
 **Schalte das _Ventil1_ sobald über das MQTT Topic "_testhost/TestValve1_" eine on-for-timer Nachricht eintrifft.**
 
-`testhost/TestVirtualValve1/on-for-timer 60`
+`testhost/TestValve1/on-for-timer 60`
