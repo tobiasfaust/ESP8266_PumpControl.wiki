@@ -6,12 +6,12 @@ Zur Messung des Füllstandes der Zisterne/Regenwassertonne kann folgender Sensor
 
 Dieser Sensor wird im Tank bis zum Boden versenkt und misst die Füllhöhe anhand des Differenzdrucks. Deshalb ist es wichtig, das das im Kabel des Levelsensors befindliche Luftröhrchen zum Druckausgleich nicht verstopft wird und dementsprechend sorgsam offen bleiben muss.
 
-Die Spezifikationen sehen gut aus, es gibt Versionen von 0-1m bis zu 0-10m Wasserstand. Dieser ist zb. bei [AliExpress](https://de.aliexpress.com/item/32861308733.html) verhältlich. Hier ein Beispiel für einen 0-5m Sensor:
+Die Spezifikationen sehen gut aus, es gibt Versionen von 0-1m bis zu 0-10m Wasserstand. Hier ein Beispiel für einen 0-5m Sensor:
 
 * Range: **0-5m** H2O/50kPa;
 * Cable Length: 6 meters
 * Measurement Medium: Water, Diesel, Fuel and Acid;
-* Power Supply: **9-32VDC**;
+* Power Supply: **12-32VDC**;
 * Output Signal: **4-20mA**;
 * Accuracy: ±0.5%FS;
 * Overload Capacity: Two times full-scale pressure;
@@ -21,15 +21,15 @@ Die Spezifikationen sehen gut aus, es gibt Versionen von 0-1m bis zu 0-10m Wasse
 * Shell Material: 316L stainless steel;
 * Explosion-proof Type: Exia II CT6;
 
-<img align="right" height="100" src="images/boostconverter.png">
+Dieser Sensor gibt ein analoges Signal über 4-20mA. Es wird ein Konverter benötigt um das Signal in ein 0-3.3V Signal zu wandeln. Dazu kann am besten ein eeinstellbarer Konverter verwendet werden. Diesen muss man mittels Jumper auf das 3.3V Ausgangssignal einstellen - beide Jumper 1/2 und 3/4 müssen entfernt werden. (siehe Teileliste)
 
-Da dieser Sensor das analoge Signal über 4-20mA ausgibt wird ein Konverter benötigt um das Signal in ein 0-3.3V Signal zu wandeln um den ESP8266 nicht zu beschädigen.
-Dazu kann folgender Konverter verwendet werden. Diesen muss man mittels Jumper auf das 3.3V Ausgangssignal einstellen - beide Jumper 1/2 und 3/4 müssen entfernt werden. Dieser ist zb. bei [Ebay](https://www.ebay.de/itm/0-4-20mA-To-0-3-3V-5V-10V-Current-To-Voltage-Module-Transmitter-Signal-Converter/173575707259) erhältlich. 
-
-<img align="right" height="100" src="images/4-20ma_converter.jpg">
-Der Sensor benötigt 12-36VDC, empfohlen sind 24VDC. Das bedeutet das ein BoostKonverter zur Stromversorgung benötigt wird. Da für den ESP8255 bereits 5VDV verfügbar sind, kann folgender BootKonverter verwendet werden, 
-erhältlich bei [AliExpress](https://www.aliexpress.com/item/MT3608-DC-DC-Inverter-Boost-Converter-Voltage-Step-Up-Adjustable-Power-Step-up-Supply-Module-2A/32833505298.html)
+Der Sensor benötigt 12-36VDC, empfohlen sind 24VDC. Da für den ESP8266 bereits 5VDC verfügbar sind kann ein BoostKonverter zur Stromversorgung verwendet werden (siehe Teileliste).
 
 Alles zusammen in einem Schaltplan sieht es final folgendermassen aus:
 
 [[images/circuit_Levelsensor.JPG]]
+
+### Teileliste
+1.    [x] [Level Transmitter Sensor 4-20mA](https://de.aliexpress.com/item/32861308733.html)
+1.    [x] [BoostConverter StepUp Adjustable Module](https://www.aliexpress.com/item/MT3608-DC-DC-Inverter-Boost-Converter-Voltage-Step-Up-Adjustable-Power-Step-up-Supply-Module-2A/32833505298.html)
+1.    [x] [Current to Voltage 4-20mA to 0-2.5V/3.3V/5V/10V Converter](https://www.ebay.de/itm/0-4-20mA-To-0-3-3V-5V-10V-Current-To-Voltage-Module-Transmitter-Signal-Converter/173575707259)
