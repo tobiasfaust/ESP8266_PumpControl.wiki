@@ -21,13 +21,13 @@ Die Spezifikationen sehen gut aus, es gibt Versionen von 0-1m bis zu 0-10m Wasse
 * Shell Material: 316L stainless steel;
 * Explosion-proof Type: Exia II CT6;
 
-<img align="right" height="150" src="images/boostconverter.png">
+<img align="right" height="100" src="images/boostconverter.png">
 
 Da dieser Sensor das analoge Signal über 4-20mA ausgibt wird ein Konverter benötigt um das Signal in ein 0-3.3V Signal zu wandeln um den ESP8266 nicht zu beschädigen.
 Dazu kann folgender Konverter verwendet werden. Diesen muss man mittels Jumper auf das 3.3V Ausgangssignal einstellen - beide Jumper 1/2 und 3/4 müssen entfernt werden. Dieser ist zb. bei [Ebay](https://www.ebay.de/itm/0-4-20mA-To-0-3-3V-5V-10V-Current-To-Voltage-Module-Transmitter-Signal-Converter/173575707259) erhältlich. 
 
 Der Sensor benötigt 12-36VDC, empfohlen sind 24VDC. Das bedeutet das ein BoostKonverter zur Stromversorgung benötigt wird. Da für den ESP8255 bereits 5VDV verfügbar sind, kann folgender BootKonverter verwendet werden (erhältlich bei [AliExpress](https://www.aliexpress.com/item/MT3608-DC-DC-Inverter-Boost-Converter-Voltage-Step-Up-Adjustable-Power-Step-up-Supply-Module-2A/32833505298.html)).
-<img align="right" height="150" src="images/4-20ma_converter.jpg">
+<img align="right" height="100" src="images/4-20ma_converter.jpg">
 
 Alles zusammen in einem Schaltplan sieht es final folgendermassen aus:
 
