@@ -2,7 +2,7 @@ Die Inspiration zur Verwendung dieses Sensors kam aus dem [FHEM-Forum](https://f
 
 Zur Messung des Füllstandes der Zisterne/Regenwassertonne kann folgender Sensor verwendet werden. 
 
-[[images/levelsensor.jpg]]
+<img align="right" height="300" src="images/levelsensor.jpg">
 
 Dieser Sensor wird im Tank bis zum Boden versenkt und misst die Füllhöhe anhand des Differenzdrucks. Deshalb ist es wichtig, das das im Kabel des Levelsensors befindliche Luftröhrchen zum Druckausgleich nicht verstopft wird und dementsprechend sorgsam offen bleiben muss.
 
@@ -21,14 +21,13 @@ Die Spezifikationen sehen gut aus, es gibt Versionen von 0-1m bis zu 0-10m Wasse
 * Shell Material: 316L stainless steel;
 * Explosion-proof Type: Exia II CT6;
 
-Da dieser Sensor das analoge Signal über 4-20mA ausgibt wird ein Konverter benötigt um das Signal in ein 0-3V Signal zu wandeln.
-Da kann folgender Konverter verwendet werden. Dieser ist zb. bei [AliExpress](https://www.aliexpress.com/item/Current-To-Voltage-Module-4-20MA-To-0-5V-Linear-Transformation-Transmitter-Module/32279199914.html) erhältlich. Muss man diese 0-5V noch weiter reduzieren, so muss ein weiterer Wiederstand in Reihe verwendet werden. ([Beispiel](https://lazyzero.de/elektronik/esp8266/wemos_d1_mini_a0/start))
+<img align="right" height="150" src="images/boostconverter.png">
 
-[[images/4-20ma_converter.jpg]]
+Da dieser Sensor das analoge Signal über 4-20mA ausgibt wird ein Konverter benötigt um das Signal in ein 0-3.3V Signal zu wandeln um den ESP8266 nicht zu beschädigen.
+Dazu kann folgender Konverter verwendet werden. Diesen muss man mittels Jumper auf das 3.3V Ausgangssignal einstellen - beide Jumper 1/2 und 3/4 müssen entfernt werden. Dieser ist zb. bei [Ebay](https://www.ebay.de/itm/0-4-20mA-To-0-3-3V-5V-10V-Current-To-Voltage-Module-Transmitter-Signal-Converter/173575707259) erhältlich. 
 
-Dieser Konverter  benötigt 24VDC. Das bedeutet das ein BoostKonverter zur Stromversorgung benötigt wird. Da für den ESP8255 bereits 5VDV verfügbar sind, kann folgender BootKonverter verwendet werden (erhältlich bei [AliExpress](https://www.aliexpress.com/item/MT3608-DC-DC-Inverter-Boost-Converter-Voltage-Step-Up-Adjustable-Power-Step-up-Supply-Module-2A/32833505298.html)).
-
-[[images/boostconverter.png]]
+Der Sensor benötigt 12-36VDC, empfohlen sind 24VDC. Das bedeutet das ein BoostKonverter zur Stromversorgung benötigt wird. Da für den ESP8255 bereits 5VDV verfügbar sind, kann folgender BootKonverter verwendet werden (erhältlich bei [AliExpress](https://www.aliexpress.com/item/MT3608-DC-DC-Inverter-Boost-Converter-Voltage-Step-Up-Adjustable-Power-Step-up-Supply-Module-2A/32833505298.html)).
+<img align="right" height="150" src="images/4-20ma_converter.jpg">
 
 Alles zusammen in einem Schaltplan sieht es final folgendermassen aus:
 
