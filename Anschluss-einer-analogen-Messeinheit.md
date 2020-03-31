@@ -27,7 +27,10 @@ Der Sensor benötigt 12-36VDC, empfohlen sind 24VDC. Da für den ESP8266 bereits
 
 Alles zusammen in einem Schaltplan sieht es final folgendermassen aus:
 
-[[images/circuit_Levelsensor.JPG]]
+<a href="../images/circuit_Levelsensor.JPG"><img src="images/circuit_Levelsensor.JPG" width="300"></a>
+<a href="../images/LevelSensorElektronik1.jpg"><img src="images/LevelSensorElektronik1.jpg" width="300"></a>
+<a href="../images/LevelSensorElektronik2.jpg"><img src="images/LevelSensorElektronik2.jpg" width="300"></a>
+
 
 ### Teileliste
 1.    [x] [Level Transmitter Sensor 4-20mA](https://de.aliexpress.com/item/32861308733.html)
