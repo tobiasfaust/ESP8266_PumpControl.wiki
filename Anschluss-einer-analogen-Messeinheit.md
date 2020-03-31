@@ -29,8 +29,8 @@ Alles zusammen in einem Schaltplan sowie fertig verdrahtet sieht es folgendermas
 
 <table><tr>
 <td><a href="images/circuit_Levelsensor.JPG"><img src="images/circuit_Levelsensor.JPG" width="300" target="_blank"></a></td>
-<td><a href="images/LevelSensorElektronik1.jpg"><img src="images/LevelSensorElektronik1.jpg" width="300" target="_blank></a></td>
-<td><a href="images/LevelSensorElektronik2.jpg"><img src="images/LevelSensorElektronik2.jpg" width="300" target="_blank></a></td>
+<td><a href="images/LevelSensorElektronik1.jpg"><img src="images/LevelSensorElektronik1.jpg" width="300" target="_blank"></a></td>
+<td><a href="images/LevelSensorElektronik2.jpg"><img src="images/LevelSensorElektronik2.jpg" width="300" target="_blank"></a></td>
 </tr></table>
 
 ### Teileliste
