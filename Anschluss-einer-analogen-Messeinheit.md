@@ -25,7 +25,7 @@ Dieser Sensor gibt ein analoges Signal über 4-20mA. Es wird ein Konverter benö
 
 Der Sensor benötigt 12-36VDC, empfohlen sind 24VDC. Da für den ESP8266 bereits 5VDC verfügbar sind kann ein BoostKonverter zur Stromversorgung verwendet werden (siehe Teileliste).
 
-Alles zusammen in einem Schaltplan sieht es final folgendermassen aus:
+Alles zusammen in einem Schaltplan sowie fertig verdrahtet sieht es folgendermassen aus:
 
 <table><tr>
 <td><a href="images/circuit_Levelsensor.JPG"><img src="images/circuit_Levelsensor.JPG" width="300"></a></td>
