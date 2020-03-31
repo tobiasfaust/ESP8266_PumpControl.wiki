@@ -29,7 +29,7 @@ Alles zusammen in einem Schaltplan sieht es final folgendermassen aus:
 
 <table><tr>
 <td><a href="images/circuit_Levelsensor.JPG"><img src="images/circuit_Levelsensor.JPG" width="300"></a></td>
-<td>a href="images/LevelSensorElektronik1.jpg"><img src="images/LevelSensorElektronik1.jpg" width="300"></a></td>
+<td><a href="images/LevelSensorElektronik1.jpg"><img src="images/LevelSensorElektronik1.jpg" width="300"></a></td>
 <td><a href="images/LevelSensorElektronik2.jpg"><img src="images/LevelSensorElektronik2.jpg" width="300"></a></td>
 </tr></table>
 
