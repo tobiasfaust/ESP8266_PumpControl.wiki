@@ -13,8 +13,6 @@ Dieser Controller kann per i2C Bus angesteuert werden. Bis zu 4 Controller sind 
 
 [[images/TB6612FNG.jpg]]
 
-[[images/finalCircuit_TB6612FNG.png]]
-
 ### Einsatz eines H-Bridge für die onBoard GPIOs
 Ebenfalls möglich ist die Nutzung einer H-Bridge über die internen GPIOs des ESP. Hierbei sind nur 2 Ventile möglich. Dafür aber sehr simpel da diese H-Bridge als einfache AufsteckPlatine erhältlich ist.
 
