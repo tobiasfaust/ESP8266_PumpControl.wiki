@@ -33,23 +33,29 @@ Sobald der eingestellte Bodenfeuchtewert unterschritten wird (hier: 29%) und der
 **Oder** der erste und zweite Zeitpunkt ist eingestellt, ein Soll Bodenfeuchtewert und Niederschlagsschwellwert muss ebenfalls eingestellt sein. dann wird bis zum Erreichen der Soll Bodenfeuchte bewässert aber nur innnerhalb des eingestellten Zeitfensters.
 
 <pre>
-defmod DOIF_Bew_VG_Wanne DOIF (([$SELF:1-time] ne "00:00" and [[$SELF:1-time]]) and [$SELF:2-treshold-moisture,0] > 0  and [?BF_VG_Wanne:moisture]<=[$SELF:2-treshold-moisture,99] and [?AgroWeather:fc0_rain]<[$SELF:2-treshold-rain,99])\
-  (set PumpControl VG-Wanne-on-for-timer [$SELF:0-duration])\
-DOELSEIF\
-(([$SELF:1-time] ne "00:00" and [[$SELF:1-time]]) and [$SELF:2-treshold-moisture,0] == 0 and [?AgroWeather:fc0_rain]<[$SELF:2-treshold-rain,99])\
-  (set PumpControl VG-Wanne-on-for-timer [$SELF:0-duration])\
-DOELSEIF\
-(([$SELF:1-time] eq "00:00" and [$SELF:2-treshold-moisture,0] > 0 and [BF_VG_Wanne:moisture]<=[$SELF:2-treshold-moisture,99] and [?AgroWeather:fc0_rain]<[$SELF:2-treshold-rain,99]))\
-  (set PumpControl VG-Wanne-on-for-timer [$SELF:0-duration])\
-DOELSEIF\
-([$SELF:1-time] ne "00:00" and [$SELF:2-time] ne "00:00" and ([[$SELF:1-time]-[$SELF:2-time]]) and [$SELF:2-treshold-moisture,0] > 0 and [BF_VG_Wanne:moisture]<=[$SELF:2-treshold-moisture,99])\
-  (set PumpControl VG-Wanne-on-for-timer [$SELF:0-duration])\
-DOELSEIF\
-([$SELF:1-treshold-moisture,0] > 0 and [BF_VG_Wanne:moisture]<=[$SELF:1-treshold-moisture,99] )\
-  (set PumpControl VG-Wanne-on-for-timer [$SELF:0-duration])\
+defmod DOIF_Bew_VG_Wanne DOIF (([$SELF:1-time] ne "00:00" and [[$SELF:1-time]]) and [$SELF:2-treshold-moisture,0] > 0  and [?BF_VG_Wanne:moisture]<=[$SELF:2-treshold-moisture,99] and [?AgroWeather:fc0_rain]<[$SELF:2-treshold-rain,99]) <br>
+  (set PumpControl VG-Wanne-on-for-timer [$SELF:0-duration])
+DOELSEIF
+(([$SELF:1-time] ne "00:00" and [[$SELF:1-time]]) and [$SELF:2-treshold-moisture,0] == 0 and [?AgroWeather:fc0_rain]<[$SELF:2-treshold-rain,99])<br>
+  (set PumpControl VG-Wanne-on-for-timer [$SELF:0-duration])
+DOELSEIF
+(([$SELF:1-time] eq "00:00" and [$SELF:2-treshold-moisture,0] > 0 and [BF_VG_Wanne:moisture]<=[$SELF:2-treshold-moisture,99] and [?AgroWeather:fc0_rain]<[$SELF:2-treshold-rain,99]))<br>
+  (set PumpControl VG-Wanne-on-for-timer [$SELF:0-duration])
+DOELSEIF
+([$SELF:1-time] ne "00:00" and [$SELF:2-time] ne "00:00" and ([[$SELF:1-time]-[$SELF:2-time]]) and [$SELF:2-treshold-moisture,0] > 0 and [BF_VG_Wanne:moisture]<=[$SELF:2-treshold-moisture,99])
+  (set PumpControl VG-Wanne-on-for-timer [$SELF:0-duration])
+DOELSEIF
+([$SELF:1-treshold-moisture,0] > 0 and [BF_VG_Wanne:moisture]<=[$SELF:1-treshold-moisture,99] )
+  (set PumpControl VG-Wanne-on-for-timer [$SELF:0-duration])
 DOELSE
+
 attr DOIF_Bew_VG_Wanne DbLogExclude .*
-attr DOIF_Bew_VG_Wanne comment cmd_1: Zeitpunkt und SollSensorFeuchte gesetzt\ cmd_2: Zeitpunkt gesetzt, keine SollSensorFeuchte\ cmd_3: Zeitpunkt nicht gesetzt, SollSensorFeuchte gesetzt\ cmd_4: Zeitraum und SollSensorFeuchte gesetzt\ cmd_5: Mindestfeuchte gesetzt, ohne Beruecksichtigung der Regenwarscheinlichkeit\ cmd_6: mache nix
+attr DOIF_Bew_VG_Wanne comment cmd_1: Zeitpunkt und SollSensorFeuchte gesetzt
+                               cmd_2: Zeitpunkt gesetzt, keine SollSensorFeuchte
+                               cmd_3: Zeitpunkt nicht gesetzt, SollSensorFeuchte gesetzt
+                               cmd_4: Zeitraum und SollSensorFeuchte gesetzt
+                               cmd_5: Mindestfeuchte gesetzt, ohne Beruecksichtigung der Regenwarscheinlichkeit
+                               cmd_6: mache nix
 attr DOIF_Bew_VG_Wanne do always
 attr DOIF_Bew_VG_Wanne readingList 1-treshold-moisture 2-treshold-moisture 2-treshold-rain 0-duration 1-time 2-time
 attr DOIF_Bew_VG_Wanne room Aussen
