@@ -64,7 +64,7 @@ set DOIF_Bew_VG_Wanne 2-treshold-rain 3
 </pre>
 
 ## Visualisierung im TabletUI
-<img align="right" width="400" height="200" src="images/examples/FHEMIntegration/tabletui_settings.png">
+<img align="right" width="400" height="300" src="images/examples/FHEMIntegration/tabletui_settings.png">
 Hier ein Beispiel wie eine Visualisierung aussehen könnte. Das Sprinkle Symbol zeigt, ob das Ventil geöffnet/geschlossen ist. Mit einem Druck auf das Symbol wird ein Schaltvorgang (on-for-timer) sofort ausgelöst. Ein weiterer Druck schließt das Ventil vorzeit vor Ablauf des on-for-timers.
 <br><br>
 Die Anzeigen der Bodenfeuchte, des Nährstoffgehaltes und der Batterie zustand beziehen sich auf den eingesetzten Bodenfeuchtesensor, hier ein Bluetooth Xiaomi Plant Sensor.
