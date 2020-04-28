@@ -77,7 +77,7 @@ Der Schalter für die Automatik aktiviert/deaktivert das DOIF.
 
 Als Erstes muss das Template " **[ftui_template_garden_sprinkle.html](https://github.com/tobiasfaust/ESP8266_PumpControl/blob/master/FHEM/ftui_template_garden_sprinkle.html)** " definiert werden. Dieses kann unverändert aus github 1:1 übernommen werden. Anschließend kann das Template im eigentlichen TabletUI Code eingebettet und mit Parametern gefüllt verwendet werden.
 
-Der folgende beispielhaft Codeblock wird dann in die eigentliche TabletUI Seite aufgenommen. Die Parameter müssen ggf nach den vorherrschenden Namensgebungen angepasst werden. Ein passendes Beispiel findet sich auch im Github " ** [ftui_garden_sprinkle.html](https://github.com/tobiasfaust/ESP8266_PumpControl/blob/master/FHEM/ftui_garden_sprinkle.html) ** "
+Der folgende beispielhaft Codeblock wird dann in die eigentliche TabletUI Seite aufgenommen. Die Parameter müssen ggf nach den vorherrschenden Namensgebungen angepasst werden. Ein passendes Beispiel findet sich auch im Github " **[ftui_garden_sprinkle.html](https://github.com/tobiasfaust/ESP8266_PumpControl/blob/master/FHEM/ftui_garden_sprinkle.html)** "
 
           <div data-template="ftui_template_garden_sprinkle.html"
             data-parameter='{"par_BF_dev":"BF_VG_Wanne",
@@ -97,4 +97,10 @@ Die Parameter bedeuteten folgendes:
 | par_on-for-timer          | Die on-for-timer Definition zu dem Ventil in der MQTT PumpControl Instanz | valve3-on-for-timer |
 | par_DOIF_Bew              | Das Device des dazugehörigen DOIF´s |DOIF_Bew_Tomaten | 
 | par_DOIF_enableAttr       | Nur zu verwenden wenn das DOIF remote via MQTT_DEVICE anggeschlossen sein sollte|mode|
+
+### Links: 
+- [x] Das FTUI Template: [ftui_template_garden_sprinkle.html](https://github.com/tobiasfaust/ESP8266_PumpControl/blob/master/FHEM/ftui_template_garden_sprinkle.html)
+- [x] Die FTUI Vorlage: [ftui_garden_sprinkle.html](https://github.com/tobiasfaust/ESP8266_PumpControl/blob/master/FHEM/ftui_garden_sprinkle.html)
+- [x] Die fhem.cfg für den RasPi der die Xiaomi Bluetooth Bodenfeuchtesensoren anbindet: [fhem.SoilMoisture.RaspberryPieZeroW.cfg](https://github.com/tobiasfaust/ESP8266_PumpControl/blob/master/FHEM/fhem.SoilMoisture.RaspberryPieZeroW.cfg)
+- [x] Die fhem.cfg der fhem Hauptinstalltion: [fhem.cfg](https://github.com/tobiasfaust/ESP8266_PumpControl/blob/master/FHEM/fhem.cfg)
 
