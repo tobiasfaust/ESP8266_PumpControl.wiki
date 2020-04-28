@@ -1,14 +1,17 @@
 Folgende MQTT Kommandos sind möglich. Die "Value" Angabe erfolgt in Sekunden.
 
-| LfdNr | MQTT Kommando | Syntax          | Beispiel |
-| :---: | :---          | :---            | :---     |
-| 1     | on-for-timer  | \<_Hostname_\>/\<_Ventil_\>/on-for-timer \<value\>| PumpControl/Ventil1/on-for-timer 300|
-| 2     | /test/on-for-timer|\<_Hostname_\>/\<_Ventil_\>/test/on-for-timer \<value\>| PumpControl/test/on-for-timer 300|
+| LfdNr | MQTT Kommando | Value | Syntax          | Beispiel |
+| :---: | :---          | :---  | :---            | :---     |
+| 1     | on-for-timer  | 1-n   | \<_Hostname_\>/\<_Ventil_\>/on-for-timer \<value\>| PumpControl/Ventil1/on-for-timer 300|
+| 2     | /test/on-for-timer| 1-n | \<_Hostname_\>/\<_Ventil_\>/test/on-for-timer \<value\>| PumpControl/test/on-for-timer 300|
+| 3     | setstate      | [0,1] | \<_Hostname_\>/\<_Ventil_\>/setstate \<value\> | PumpControl/Ventil1/setstate 1 |
 
 Der Platzhalter "_Hostname_" ist der in den Basiseinstellungen konfigurierte Hostname. Der Platzhalter "_Ventil_" ist das konfigurierte MQTT SubTopic (also der Name des Ventils) in den Ventileinstellungen.
 
 Das Kommando "/test/on-for-timer" schaltet immer das erste konfigurierte Ventil ist primär zum testen nach einer Erstinstallation gedacht.
 
+Mittels _setstate_ Kommando wird ein **ON** bzw **OFF** gesendet. Es wird nicht empfohlen diesen Befehl für Ventile zu benutzen da hier keine automatische Abschaltung erfolgt.
+ 
 Die folgenden Informationen werden per MQTT bereitgestellt. Das Topic beginnt immer mit dem konfiguriertem Hostnamen und ist in der folgenden Tabelle nicht extra aufgeführt
 
 | LfdNr | MQTT Topic | Wert            | Sendeintervall          | Beschreibung |
