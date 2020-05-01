@@ -56,7 +56,7 @@ Die folgenden Abbildungen zeigt eine beispielhafte Konfiguration. Hierzu wird vo
 ### Einstellungen für den optionalen Sensor
 [[images/examples/impuls-tb6612/page_sensor.jpg]]
 ### Einstellungen der Ventile
-[[images/examples/impuls-tb6612/page_valve.JPG]]
+[[images/examples/impuls-tb6612/page_valve.jpg]]
 ### Einstellungen zu optionalen Relationen
 [[images/examples/impuls-tb6612/page_relations.jpg]]
 
