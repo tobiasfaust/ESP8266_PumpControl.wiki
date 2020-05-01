@@ -72,9 +72,9 @@ nach Ablauf der 10 Sekunden sollte das Ventil wieder selbständig schließen und
 Mit einer IP54 80x130mm Abzweigdose können alle Komponenten spritzwassergeschützt untergebracht werden. Mit jeweils einer 1/2" zu 13mm Schlauchtülle können die Ventile an zb. den 1/2" Gardena Verlegeschlauch angeschlossen werden.
 
 <table border="0"><tr>
-<td><img height="300" src="images/examples/impuls-tb6612/BasisImpulsFinal1.jpeg"></td>
-<td><img height="300" src="images/examples/impuls-tb6612/BasisImpulsFinal2.jpeg"></td>
-<td><img height="300" src="images/examples/impuls-tb6612/BasisImpulsFinal3.jpeg"></td>
+<td><img height="300" src="images/examples/impuls-tb6612/BasisImpulsFinal1.jpg"></td>
+<td><img height="300" src="images/examples/impuls-tb6612/BasisImpulsFinal2.jpg"></td>
+<td><img height="300" src="images/examples/impuls-tb6612/BasisImpulsFinal3.jpg"></td>
 </tr></table>
 
 ### Links: 
