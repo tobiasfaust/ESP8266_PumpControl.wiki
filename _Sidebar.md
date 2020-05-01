@@ -21,5 +21,6 @@
 1. [Integration in FHEM](Integration-FHEM)
 1. [Beispiele zum Aufbau](Beispiele-zum-Aufbau)
     - [Beispiel Minimal Installation](Beispiel-Minimal-Installation)
-    - [Beispiel mit Impulsventil](Beispiel-mit-einem-Impulsventil)
+    - [Beispiel mit Impulsventil](Beispiel-mit-einem-Impulsventil-%231)
+    - [Beispiel mit Impulsventil](Beispiel-mit-einem-Impulsventil-%232)
     - [Beispiel einer Ringleitung mit separierten Zonen](Beispiel-Ringleitung)
