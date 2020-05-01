@@ -18,9 +18,16 @@ Das MotorShield Board muss zwingend vor der Verwendung mit einer aktuellen Firmw
 * [Originale Anleitung zur Firmware Aktualisierung](https://hackaday.io/project/18439-motor-shield-reprogramming)
 <br>
 Sollen mehrere MotorShiels verwendet werden, so müssen verschiedene Binaries verwendet werden da die i2c Adresse leider hart im Code programmiert ist und die Lötaugen zur Einstelung der i2c Adresse auf dem Board keine Funktion haben.
-Die Binaries sind hier zu finden: [motor_shield_XX_bin.zip](https://github.com/pbugalski/wemos_motor_shield/files/1434679/motor_shield_XX_bin.zip) 
-<br>
+Die Binaries sind hier zu finden: 
+
+- [x] [motor_shield_XX_bin.zip](https://github.com/pbugalski/wemos_motor_shield/files/1434679/motor_shield_XX_bin.zip) 
+
 Ist die Firmware neu aufgespielt, so müssen hinten auf dem Board die Lötaugen zum STANDBY für i2c verbunden werden. Ab jetzt ist das Board betriebsbereit.
+
+<table border="0"><tr>
+<td><img height="300" src="images/examples/impuls-tb6612/tb6612.jpg"></td>
+<td><img height="300" src="images/examples/impuls-tb6612/tb6612_esp8266.jpg"></td>
+</tr></table>
 
 ### Abschlussarbeiten
 Nun wird per Schraubklemmen am POwerShield, oder der ESP direkt per MicroUSB Stecker mit einem Ladegerät Eurer Wahl gemäß den Boardspezifikationen versogt mit mindestens 1A Leistung. Je nach verwendeten Impulsventilen (abweichend aus diesem Artikel) ist ein weiteres Netzteil notwendig.
@@ -83,4 +90,4 @@ Mit einer IP54 80x130mm Abzweigdose können alle Komponenten spritzwassergeschü
 - [x] [Elektrisches Magnetventil, 3,6 VDC 1/2"Elektromagnetisches Impulsventil Messingmagnetventil Für die Wasserregelung ](https://www.amazon.de/dp/B07ZHDF5QM)
 - [x] [MQTT Desktop Client](https://mqttfx.jensd.de)
 - [x] [PP-Schlauchtülle Überwurfmutter x Tülle 1/2" x 13mm; ArtNr:PF251](https://www.pvc-welt.de/PP-Schlauchtuelle-Ueberwurfmutter-x-Tuelle_3)
-- [x] [Kopp 348804003 Abzweigdose Aufputz-Feuchtraum, ohne Klemmleiste, IP 54, 80 x 130 x 40mm]()
+- [x] [Kopp 348804003 Abzweigdose Aufputz-Feuchtraum, ohne Klemmleiste, IP 54, 80 x 130 x 40mm](https://www.amazon.de/gp/product/B004JXU95U)
