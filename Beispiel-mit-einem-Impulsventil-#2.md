@@ -49,6 +49,8 @@ Die folgenden Abbildungen zeigt eine beispielhafte Konfiguration. Hierzu wird vo
 * wir haben kein Trinkwasser Bypass
 * wir haben keinen Sensor
 
+**Wichtig:** Da bei diesem MotorShield pro Motor nur ein Port notwendig ist, muss der selbe Port 2x eingetragen werden, siehe Abbildung
+
 ### Startseite mit Statusübersicht
 [[images/examples/impuls-tb6612/page_status.jpg]]
 ### Basiseinstellungen
