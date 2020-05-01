@@ -22,6 +22,11 @@ Die Binaries sind hier zu finden: [motor_shield_XX_bin.zip](https://github.com/p
 <br>
 Ist die Firmware neu aufgespielt, so müssen hinten auf dem Board die Lötaugen zum STANDBY für i2c verbunden werden. Ab jetzt ist das Board betriebsbereit.
 
+<table border="0"><tr>
+<td><img height="300" src="images/examples/impuls-tb6612/tb6612.jpg"></td>
+<td><img height="300" src="images/examples/impuls-tb6612/tb6612_esp8266.jpg"></td>
+</tr></table>
+
 ### Abschlussarbeiten
 Nun wird per Schraubklemmen am POwerShield, oder der ESP direkt per MicroUSB Stecker mit einem Ladegerät Eurer Wahl gemäß den Boardspezifikationen versogt mit mindestens 1A Leistung. Je nach verwendeten Impulsventilen (abweichend aus diesem Artikel) ist ein weiteres Netzteil notwendig.
 <br><br>
