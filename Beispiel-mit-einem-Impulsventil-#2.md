@@ -8,21 +8,11 @@ Dazu werden folgende Bauteile benötigt (Links dazu am Ende des Aktikels)
 * optional: Wemos Dual Base für Mini D1 
 * 2 Mini Bistabile Ventile 3.6VDC
 
-Siehe dazu auch [[Anschluss-von-bistabilen-Ventilen]].
 Das PowerShield benötigt man wenn mehr als 5VDC anliegen. Andernfalls kann das PowerShield auch weggelasen werden.
 Das Dual Base benötigt man, wenn man nur eine begrenzte Bauhöhe des Gehäuses zur Verfügung hat (wie hier im Beispiel)
 
 ### Vorbereitung des Wemos TB6612FNG I2C MotorShield
-Das MotorShield Board muss zwingend vor der Verwendung mit einer aktuellen Firmware aktualisiert werden. Ohne diesen Schritt funktioniert das Board nicht. Siehe dazu die Folgende Artikel:
-* [Anleitung zur Aktualisierung der Firmware bei LetsControlIT](https://www.letscontrolit.com/wiki/index.php/WemosMotorshield#Installation)
-* [Originale Anleitung zur Firmware Aktualisierung](https://hackaday.io/project/18439-motor-shield-reprogramming)
-<br>
-Sollen mehrere MotorShiels verwendet werden, so müssen verschiedene Binaries verwendet werden da die i2c Adresse leider hart im Code programmiert ist und die Lötaugen zur Einstelung der i2c Adresse auf dem Board keine Funktion haben.
-Die Binaries sind hier zu finden: 
-
-- [x] [motor_shield_XX_bin.zip](https://github.com/pbugalski/wemos_motor_shield/files/1434679/motor_shield_XX_bin.zip) 
-
-Ist die Firmware neu aufgespielt, so müssen hinten auf dem Board die Lötaugen zum STANDBY für i2c verbunden werden. Ab jetzt ist das Board betriebsbereit.
+Das MotorShield Board muss zwingend vor der ersten Verwendung vorbereitet und mit einer aktuellen Firmware aktualisiert werden. Ohne diesen Schritt funktioniert das Board nicht. Siehe dazu auch [[Anschluss-von-bistabilen-Ventilen]].
 
 <table border="0"><tr>
 <td><img height="300" src="images/examples/impuls-tb6612/tb6612.jpg"></td>
