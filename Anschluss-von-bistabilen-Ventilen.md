@@ -8,13 +8,24 @@ Es gibt diverse Ausführen dieser Ventile die verschiedene Spannungen benötigen
 Um diese Ventile nun hardwareseitig an den ESP8266 anzuschließen bestehen die folgende 2 Möglichkeiten.
 
 ### Einsatz von TB6612FNG Controllern
-Dieser Controller kann per i2C Bus angesteuert werden. Bis zu 4 Controller sind parallel möglich. Pro Controller können 2 Ventile versorgt werden. Dieses Shield kann auf einen Wemos D1Mini einfach aufgesteckt werden. Zur Vollständigkeit ist im Folgenden der Schaltplan zu finden. Für weitere Spezifikationen ist auch [diese Seite](https://tronixlabs.com.au/esp8266/wemos-esp8266/wemos-d1-mini-motor-shield-tb6612fng-australia/) empfohlen.<br>
-**Wichtig:** Es gibt diesen Controller mit und ohne i2c. Es **muss** die i2c Variante sein.
+Dieser Controller kann per i2C Bus angesteuert werden. Bis zu 4 Controller sind parallel möglich. Pro Controller können 2 Ventile versorgt werden, damit sind also maximal 8 bistabile Ventile pro ESP8266 möglich. (Nutzt man zusätzlich noch hier Aufsteckplatine aus dem nächsten Abschnitt, so sind maximal 10 bistabile Ventile pro ansteuerbar.) Dieses Shield kann auf einen Wemos D1 Mini einfach aufgesteckt werden. Für weitere Boardspezifikationen ist auch [diese Seite](https://tronixlabs.com.au/esp8266/wemos-esp8266/wemos-d1-mini-motor-shield-tb6612fng-australia/) empfohlen.<br>
+**Wichtig:** Es gibt diesen Controller mit und ohne i2c. Es **muss** die i2c Variante sein. Weiterhin muss der Controller vor der ersten Verwendung zwingend mit einer neuen Firmware geupdated werden. Folgende Links veweisen auf Anleitungen mit verschiedenen Ansätzen:
+
+* [Originale Anleitung zur Firmware Aktualisierung](https://hackaday.io/project/18439-motor-shield-reprogramming)
+* [Anleitung zur Aktualisierung der Firmware bei LetsControlIT](https://www.letscontrolit.com/wiki/index.php/WemosMotorshield#Installation)
+* [Firmware Update mit einem ESP8266](https://github.com/thomasfredericks/wemos_motor_shield)
+
+Sollen mehrere MotorShiels verwendet werden, so müssen verschiedene Binaries verwendet werden da die i2c Adresse leider hart im Code programmiert ist und die Lötaugen zur Einstellung der i2c Adresse auf dem Board keine Funktion haben.
+Die Binaries sind hier zu finden: 
+
+- [x] [motor_shield_XX_bin.zip](https://github.com/pbugalski/wemos_motor_shield/files/1434679/motor_shield_XX_bin.zip) 
+
+Ist die Firmware neu aufgespielt, so müssen hinten auf dem Board die Lötaugen zum STANDBY für i2c verbunden werden. Ab jetzt ist das Board betriebsbereit.
 
 [[images/TB6612FNG.jpg]]
 
 ### Einsatz eines H-Bridge für die onBoard GPIOs
-Ebenfalls möglich ist die Nutzung einer H-Bridge über die internen GPIOs des ESP. Hierbei sind nur 2 Ventile möglich. Dafür aber sehr simpel da diese H-Bridge als einfache AufsteckPlatine erhältlich ist.
+Ebenfalls möglich und gegenüber dem TB6612FNG Controller weitaus einfacher, ist die Nutzung einer H-Bridge über die internen GPIOs des ESP. Hierbei können aber nur 2 Ventile angeschlossen werden. Dafür aber sehr simpel zu handhaben da diese H-Bridge als einfache AufsteckPlatine schon fertig mit allen notwendigen Schraubklemmen erhältlich ist.
 
 [[images/L293D_MotorDriver.jpg]]
 
