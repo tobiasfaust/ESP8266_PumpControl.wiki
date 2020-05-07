@@ -2,7 +2,7 @@ Folgende Schritte sind notwendig um den Sketch zu bauen.
 
 Voraussetzungen:
 * installierte Arduino IDE >= 1.6.13
-* in der IDE installiertes ESP8266 Board über den BoardManager
+* in der IDE installiertes ESP8266 Board über den BoardManager, getestet mit Version **2.6.3**
 
 Folgende Libraries müssen als Zip oder über den LibraryManager installiert werden
 
