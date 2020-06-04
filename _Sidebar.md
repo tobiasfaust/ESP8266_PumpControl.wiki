@@ -25,4 +25,4 @@
     - [Beispiel mit Impulsventil #2](Beispiel-mit-einem-Impulsventil-%232)
     - [Beispiel einer Ringleitung mit separierten Zonen](Beispiel-Ringleitung)
 1. Technik
-    - [vollautomatischer Releaseprozess](Technik:-CI-CD)
+    - [vollautomatischer Releaseprozess](Technik%3A-CI-CD)
