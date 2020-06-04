@@ -14,8 +14,18 @@ Auf dieser Seite werden alle Grundeinstellungen getätigt. Diese sind für eine 
 | 8     | Adresse OLED1306 | 3C | i2c Adresse des OLED 1306 in hex (ohne 0x), 3C = 0x3C|
 | 9     | Aktivierung eines Trinkwsser Bypass| Ja/Nein | |
 | 10    | Trinkwasser Bypass| [Ventil] | Auswahl eines bereits konfigurierten Ventils welches als TrinkwasserBypass fungiert|
+| 11    | Automatisches Update | Auto/Manuell | siehe Anmerkungen |
+| 12    | Update-URL | URL | URL des json Files für Updates |
+| 13    | Auswahl der Stage | Prod/PreLive/Dev | Produktive Stable Releases oder ReLive oder Beta Phasen Development Releases |
 
 ### Anmerkungen zum Trinkwasser Bypass 
 Es gibt die Möglichkeit einen Trinkwasserbypass zu konfigurieren falls der Regenspeicher leer ist bzw die eingestellte Füllstandsuntergrenze erreicht hat um dann auf Trinkwasser oder eine andere alternative Quelle umzustellen.
 Dazu wird an diesem Port natürlich kein klassisches Magnetventil sondern in 3Wegeventil angeschlossen. Damit der Umschaltprozess funktioniert muss ein Sensor konfiguriert sein der die Füllhöhe des Regenspeichers kontinuierlich misst. 
 In dem Beispiel der [Ringleitung](Beispiel-Ringleitung) ist in der Illustration ein solches 3Wegeventil enthalten
+
+### Anmerkungen zum automatischen Update
+Mittels automatischem Update kann der ESP neue Releases abhängig der gewählten Stage [Produktion|PreLive|Development] vollautomatisch empfangen. Das spart die Zeit eines manuellen Updatens, insbesondere wenn man mehrere Devices im Einsatz hat.
+Wählt man die Option des manuellen Updates aus, so werden in einer Auswahlliste alle pro Stage zur Verfügung stehenden Releases angezeigt. Mit Klick auf den Button "Install" installiert man das ausgewählte Release und der ESP startet anschließend neu.
+
+Als Json File muss man immer die folgende Adresse angeben:<br>
+**http://tfa-releases.s3-website.eu-central-1.amazonaws.com/ESP8266_PumpControl/releases.json**
