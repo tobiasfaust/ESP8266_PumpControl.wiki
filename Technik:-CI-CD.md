@@ -21,8 +21,7 @@ Falls es sich um eine PreLive oder sogar um eine Produktive Stable version hande
 1. Generierung eines library Packages und Hinzufügen zum Release
 1. Generierung des Quellcode Packages und Hinzufügen zum Release
 
-Um diese einzelnen Schritte automatisch auszuführen wurde der folgende Prozess eingeführt. Folgendes Diagramm illustriert dies:
-
+Um diese einzelnen Schritte automatisch auszuführen wurde der folgende Prozess eingeführt. 
 
 Das Ganze funktioniert mit einem Branching Model. Dafür gibt es 3 Branches:
 * master Branch als Produktivbranch
