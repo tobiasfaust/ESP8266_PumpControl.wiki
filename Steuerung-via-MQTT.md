@@ -21,3 +21,4 @@ Die folgenden Informationen werden per MQTT bereitgestellt. Das Topic beginnt im
 | 3     | /raw       | integer         | nach einer Messung      | RohDatenWert der Sensor Messung |
 | 4     | /level     | [0..100]        | nach einer Messung      | prozentual umgerechneter Füllstandswert in Prozent|
 | 5     | /IP        | IPv4 Adresse    | nach WiFi Connect       | IP Adresse nach WiFi Connect|
+| 6     | /state     | [Online|Offline]| Event                   | Status des Devices nach einem Reconnect oder  Verbindungsabbruch |
