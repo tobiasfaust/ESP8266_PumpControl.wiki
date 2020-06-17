@@ -14,11 +14,12 @@ Mittels _setstate_ Kommando wird ein **ON** bzw **OFF** gesendet. Es wird nicht 
  
 Die folgenden Informationen werden per MQTT bereitgestellt. Das Topic beginnt immer mit dem konfiguriertem Hostnamen und ist in der folgenden Tabelle nicht extra aufgeführt
 
-| LfdNr | MQTT Topic | Wert            | Sendeintervall          | Beschreibung |
+| LfdNr | MQTT Topic | Wert / Beispiel | Sendeintervall          | Beschreibung |
 | :---: | :---       | :---            | :---                    | :---         |
-| 1     | /\<_Ventil_\>/state| [0\|1]   | nach einem Schaltvorgang| Gibt den Status des Ventils an (An oder Aus) |
+| 1     | /\<_Ventil_\>/state| [0\|1]  | nach einem Schaltvorgang| Gibt den Status des Ventils an (An oder Aus) |
 | 2     | /Threads   | [0..n]          | nach einem Schaltvorgang| Anzahl der aktuell geöffneten Ventile |
 | 3     | /raw       | integer         | nach einer Messung      | RohDatenWert der Sensor Messung |
 | 4     | /level     | [0..100]        | nach einer Messung      | prozentual umgerechneter Füllstandswert in Prozent|
 | 5     | /IP        | IPv4 Adresse    | nach WiFi Connect       | IP Adresse nach WiFi Connect|
-| 6     | /state     | [Online/Offline]| nach WiFi Connect / Verbindungsabbruch | Status des Devices nach einem Reconnect oder  Verbindungsabbruch |
+| 6     | /state     | [Online\|Offline]| nach WiFi Connect / Verbindungsabbruch | Status des Devices nach einem Reconnect oder  Verbindungsabbruch |
+| 7     | /version   | zb. 2.4.4 - 43 (DEV) | nach WiFi Connect  | Name des Releases und Version, identisch mit der angezeigten Version in der Kopfzeile der PumpControl Konfigurations Webseite|
