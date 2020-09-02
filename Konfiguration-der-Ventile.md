@@ -11,7 +11,7 @@ Folgende Daten müssen pro Ventildefinition eingetragen werden:
 | 3     | Type   | normal|bistabil | Angabe ob es sich um ein normales oder Bistabiles Ventil handelt|
 | 4     | Port   | 1..256          | Portnummer, siehe [Definition/Verschlüsselung der Portnummern](Definition-Verschlüsselung-der-Portnummern)|
 | 5     | Reverse| Ja/Nein         | Aktiviere, wenn das Ventil auf LOW schaltet|
-| 6     |Auto Off| 1..65000        | Angabe in Sekunden, wann das Ventil spätestens ausgeschaltet werden soll, falls es nicht mit einem on-for-timer eingeschaltet wurde| 
+| 6     |Auto Off| 0..65000        | Angabe in Sekunden, wann das Ventil spätestens ausgeschaltet werden soll, falls es nicht mit einem on-for-timer eingeschaltet wurde. 0 = deaktiviert| 
 
 Wird als Typ ein bistabiles Ventil ausgewählt, so werden anstatt des normalen "Ports" die folgenden Werte abgefragt:
 
