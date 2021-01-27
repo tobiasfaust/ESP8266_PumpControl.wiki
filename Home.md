@@ -1,7 +1,7 @@
-## Willkommen auf den ESP8266 PumpControl Wiki-Seiten!
+## Willkommen auf den ESP PumpControl Wiki-Seiten!
 
 Mit diesem Sketch bekommnt man die Möglichkeit, Bewässerungsventile effizient zu steuern. Dabei kann der Aufbau der Anlage von "sehr einfach" bis "hoch komplex" mit mehreren dezentral verteilten und miteinander kommunizierenden Steuerungen varieren. Alle Features sind optional und können via integrierter Weboberfläche konfiguriert sowie auch deaktiviert werden.
-Im [einfachsten Fall](Beispiel-Minimal-Installation) benötigt man aber nur ein Relais und ein ESP8266.
+Im [einfachsten Fall](Beispiel-Minimal-Installation) benötigt man aber nur ein Relais und ein ESP8266 oder ESP32.
 
 ### Die folgenden Ventile werden unterstützt:
 * klassische Ventile (Strom An -> Offen / Strom aus -> Geschlossen, zb. Gardena/Hunter 24VAC Ventile)
@@ -25,6 +25,7 @@ Als Beispiel sei eine oder mehrere verlegte Ringleitungen genannt bei dem jede R
 * bis zu 8x i2C PCF8574 Controller (also maximal 64 Ventile)
 * Ansteuerung der Ventile direkt über interne GPIOs 
 * bis zu 4x i2C TB6612FNG Motordriver für bistabile Ventile (also maximal 8 Ventile)
+* Ventile über den 1Wire DS2408 IC, mehrere DS2408 sind möglich 
 * Ultraschallsensor HCS-SR04 zur Füllstandsmessung
 * Analoge Messeinheit zur Füllstandsmessung
 * i2C OLED Display SSD1306
