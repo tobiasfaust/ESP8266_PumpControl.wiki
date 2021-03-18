@@ -6,7 +6,7 @@
     - [Anschluss von normalen Ventilen](Anschluss-von-normalen-Ventilen)
     - [Anschluss von bistabilen Ventilen](Anschluss-von-bistabilen-Ventilen)
     - [Anschluss von Gardena 9V Impulsventilen](Anschluss-von-Gardena-9V-Impulsventilen)
-    - [Anschluss eines SSD1306 OLED-Displays](Anschluss-eines-SSD1306-OLED-Displays)
+    - [Anschluss eines OLED-Displays](Anschluss-eines-OLED-Displays)
     - [Anschluss eines Ultraschallsensors](Anschluss-eines-Ultraschallsensors)
     - [Anschluss eines analogen Füllstandssensors](Anschluss-einer-analogen-Messeinheit)
 1. Konfiguration
