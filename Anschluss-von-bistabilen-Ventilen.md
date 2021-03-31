@@ -20,14 +20,14 @@ Die Binaries sind hier zu finden:
 
 - [x] [motor_shield_XX_bin.zip](https://github.com/pbugalski/wemos_motor_shield/files/1434679/motor_shield_XX_bin.zip) 
 
-Ist die Firmware neu aufgespielt, ist das Board betriebsbereit. Hinten auf dem Board müssen keine Lötaugen verändert werden. In der Portkonfiguration muss bei diesem Controller pro Ventil für Port1 und Port2 der jeweils selbe Port eingestellt werden
+Ist die Firmware neu aufgespielt, ist das Board betriebsbereit. Hinten auf dem Board müssen keine Lötaugen verändert werden. In der Portkonfiguration muss bei diesem Controller pro Ventil für Port1 und Port2 der jeweils selbe Port eingestellt werden. Siehe auch [diesem Abschnitt](https://github.com/tobiasfaust/ESP8266_PumpControl/wiki/Definition-Verschlüsserung-der-Portnummern)
 
 |Motor Shield           |Motor  | Portnummer|PortConfig|
 |:---                   |:---:  |:---:      |:---:     |
-|Controller 1	        |Motor A| 137	    |port1     |
-|Controller 1	        |Motor A| 137	    |port2     |
-|Controller 1	        |Motor B| 138	    |port1     |
-|Controller 1	        |Motor B| 138	    |port2     |
+|Controller 1	        |Motor A| 130	    |port1     |
+|Controller 1	        |Motor A| 130	    |port2     |
+|Controller 1	        |Motor B| 131	    |port1     |
+|Controller 1	        |Motor B| 131	    |port2     |
 
 
 [[images/TB6612FNG.jpg]]
