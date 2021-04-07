@@ -7,9 +7,10 @@ Als erstes muss sich für einen von 3 möglichen Sensortypen entschieden werden:
 | LfdNr | Name                  | Beschreibung                                         |
 | :---: | :---:                 | :---                                                 |
 | 1     | kein Sensor           | Es soll kein Sensor verwendet werden |
-| 2     | analoger Sensor       | Es soll ein analoger Sensor verwendet werden |
-| 3     | HCSR-04 Sensor        | Es soll der Ultraschallsensor HCSR-04 verwendet werden |
-| 4     | externer MQTT Sensor  | Die Sensordaten sollen aus einem vorhanden MQTT Topic genutzt werden|
+| 2     | Füllstandsmessung mit Analogsignal am ESP| Es soll ein analoger Sensor verwendet werden. Dieser wird direkt an einem AnalogEingang des ESP angeschlossen  | 
+| 3     | Füllstandsmessung mit Analogsignal am ADS1115| Es soll ein analoger Sensor verwendet werden. Dieser wird direkt an einem ADS1115 ADC via i2c-Bus angeschlossen|
+| 4     | HCSR-04 Sensor        | Es soll der Ultraschallsensor HCSR-04 verwendet werden |
+| 5     | externer MQTT Sensor  | Die Sensordaten sollen aus einem vorhanden MQTT Topic genutzt werden|
 
 Wird ein analoger Sensor ausgewählt, so müssen nun folgende Daten eingegeben werden:
 
@@ -18,6 +19,13 @@ Wird ein analoger Sensor ausgewählt, so müssen nun folgende Daten eingegeben w
 | 1     | Messintervall         | 30         | Messintervall in Sekunden |
 | 2     | RAW Wert Maximum      | 1004       | Der Raw Wert des Sensor wenn der Regenspeichers voll ist. Kann auf der StatusSeite abgelesen werden.|
 | 3     | RAW Wert Minimum      | 34         | Der Raw Wert des Sensor wenn der Regenspeichers leer ist. Kann auf der StatusSeite abgelesen werden.|
+
+Wird ein ADS1115 ADC verwendet, so kommen noch folgende Einstellmöglichkeiten hinzu:
+
+| LfdNr | Name                  | Bsp. Value | Beschreibung                                         |
+| :---: | :---:                 | :---:      | :---                                                 |
+| 1     | i2c Adresse des ADS1115  | 48      | Angabe der i2c Adresse des ADS1115 ADC, wenn ein ADS erkannt wird, so steht die i2c Adresse auf der Status Seite und kann dort abgelesen werden.|
+| 2     | Portnummer am ADS1115 bei dem das Signal anliegt | 0..3 | Angabe des verwendeten Ports am ADS1115 ADC|
 
 Wird der HCSR_04 Sensor verwendet, so müssen folgende zusätzliche Daten angegeben werden:
 
