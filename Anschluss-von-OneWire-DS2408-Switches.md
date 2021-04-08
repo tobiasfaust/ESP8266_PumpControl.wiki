@@ -17,6 +17,8 @@ Im einfachsten Fall wird der DS2408 mit 3.3V betrieben welches den Einsatz eines
 <td><a href="images/DS2408_module.jpg "><img src="images/DS2408_module.jpg" width="300" target="_blank"></a></td>
 </tr></table>
 
+***
+
 ### Teileliste
 1.    [x] [1-wire Portexpander; DS2408; 3,3/5VDC ](https://www.tme.eu/de/details/mikroe-1874/erweiterungsboards/mikroelektronika/expand-3-click/)
 1.    [ ] [1-Wire 8-Fach Schaltmodul 230V 16A mit Tastereingängen V2](https://www.esera.de/produkte/schnaeppchen/431/1-wire-8-fach-schaltmodul-230v-16a-mit-tastereingaengen-v2?c=119)
