@@ -38,7 +38,7 @@ Alles zusammen in einem Schaltplan sowie fertig verdrahtet sieht es folgendermas
 </tr></table>
 
 ### Anschluss über einen ADS1115 Analog-Digital Converter (ADC)
-Bei vielen ESP32 ist der onboard ADC sehr ungenau. Z.b. schwankt der gemessene Wert bei einem stabilen Analogsignal über +/- 10%. Da bei dieser Volatilität eine stabile Füllhöhenmessung nicht möglich ist wird die Nutzung eines externen präzisen AnalogDigitalConverter empfohlen. Der ADS1115 ADC ist am i2c Bus anzuschließen. Wenn dieser am i2c-Bus erkannt wird, wird die i2c Adresse auf der Statusseite ausgewiesen. Diese Adresse kann dann auf der Konfigurationsseite des Sensors eingetragen werden.
+Bei vielen ESP32 ist der onboard ADC sehr ungenau. Z.b. schwankt der gemessene Wert bei einem stabilen Analogsignal über +/- 10%. Da bei dieser Volatilität eine stabile Füllhöhenmessung nicht möglich ist wird die Nutzung eines externen präzisen AnalogDigitalConverter empfohlen. Der ADS1115 ADC ist am i2c Bus anzuschließen. Wenn dieser am i2c-Bus erkannt wird, wird die i2c Adresse auf der Statusseite ausgewiesen. Diese Adresse kann dann auf der Konfigurationsseite ([[Konfiguration-eines-Sensors]]) des Sensors eingetragen werden.
 
 <table><tr>
 <td><a href="images/ads1115.jpg"><img src="images/ads1115.jpg" width="300" target="_blank"></a></td>
