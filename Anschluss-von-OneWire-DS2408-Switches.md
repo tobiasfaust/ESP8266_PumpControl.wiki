@@ -4,6 +4,9 @@ Es können mehrere "[1-Wire 8-Channel Addressable Switch](https://www.maximinteg
 <img align="right" width="200" height="200" src="images/DS2408_module_Single.jpg">
 Im einfachsten Fall wird der DS2408 mit 3.3V betrieben welches den Einsatz eines Levelshifters überflüssig macht. Welchen Port man am ESP als 1Wire Port definiert ist jedem selbst überlassen.
 
+<br>
+<br>
+
 |DS2408|ESP|
 |:---:|:---:|
 |VCC  | 3.3V|
