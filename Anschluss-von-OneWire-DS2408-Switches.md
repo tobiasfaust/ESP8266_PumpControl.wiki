@@ -10,6 +10,8 @@ Im einfachsten Fall wird der DS2408 mit 3.3V betrieben welches den Einsatz eines
 |GND  |GND  |
 |OWD0 |Onewire Port am ESP|
 
+### weitere Beispiele für 1wire DS2408 Hardware
+
 <table><tr>
 <td><a href="images/DS2408_module_Hutschiene.jpg "><img src="images/DS2408_module_Hutschiene.jpg " width="300" target="_blank"></a></td>
 <td><a href="images/DS2408_module.jpg "><img src="images/DS2408_module.jpg" width="300" target="_blank"></a></td>
