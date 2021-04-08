@@ -3,6 +3,8 @@
 Mit diesem Sketch bekommnt man die Möglichkeit, Bewässerungsventile effizient zu steuern. Dabei kann der Aufbau der Anlage von "sehr einfach" bis "hoch komplex" mit mehreren dezentral verteilten und miteinander kommunizierenden Steuerungen varieren. Alle Features sind optional und können via integrierter Weboberfläche konfiguriert sowie auch deaktiviert werden.
 Im [einfachsten Fall](Beispiel-Minimal-Installation) benötigt man aber nur ein Relais und ein ESP8266 oder ESP32.
 
+[[images/examples/simple/page_status.jpg]]
+
 ### Die folgenden Ventile werden unterstützt:
 * klassische Ventile (Strom An -> Offen / Strom aus -> Geschlossen, zb. Gardena/Hunter 24VAC Ventile)
 * Bistabile Ventile (Stromstoss- oder Impulsventile, zb. Gardena 9V Ventile)
