@@ -65,5 +65,24 @@ Sobald in der Basiskonfiguration 1Wire aktiviert wurde, erscheint in der Navigat
 | 15    | D8    | 215   |
 | 16    | D0    | 216   |
 
+### Nutzung der internen ESP32 GPIO Ports
+
+| GPIO | Name | Port |
+| :---: | :---: | :---: |
+| 4     | D24   | 204   |
+| 13    | D13   | 213   |
+| 16    | RX2   | 216   |
+| 17    | TX2   | 217   |
+| 18    | D18   | 218   |
+| 19    | D19   | 219   |
+| 21    | D21/SDA| 221   |
+| 22    | D22/SCL| 222   |
+| 23    | D23   | 223   |
+| 25    | D25   | 225   |
+| 26    | D26   | 226   |
+| 27    | D27   | 227   |
+| 32    | D32   | 232   |
+| 33    | D33   | 233   |
+
 ### Beispiel
 Wurden 2 normale 24VAC Ventile an einem unverändertem PCF8574 Controllerboard an dessen Pins 1 und 2 über entsprechende Relais angeschlossen, so müssen diese Ventile hier mit 65 bzw 66 konfiguriert werden.
