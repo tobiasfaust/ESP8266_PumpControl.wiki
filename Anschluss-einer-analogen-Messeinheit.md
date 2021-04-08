@@ -21,9 +21,13 @@ Die Spezifikationen sehen gut aus, es gibt Versionen von 0-1m bis zu 0-10m Wasse
 * Shell Material: 316L stainless steel;
 * Explosion-proof Type: Exia II CT6;
 
-Dieser Sensor gibt ein analoges Signal über 4-20mA. Es wird ein Konverter benötigt um das Signal in ein 0-3.3V Signal zu wandeln. Dazu kann am besten ein eeinstellbarer Konverter verwendet werden. Diesen muss man mittels Jumper auf das 3.3V Ausgangssignal einstellen - beide Jumper 1/2 und 3/4 müssen entfernt werden. (siehe Teileliste)
+Dieser Sensor gibt ein analoges Signal über 4-20mA. Es wird ein Konverter benötigt um das Signal in ein 0-3.3V Signal zu wandeln. Dazu kann am besten ein einstellbarer Konverter verwendet werden. Diesen muss man mittels Jumper auf das 3.3V Ausgangssignal einstellen - beide Jumper 1/2 und 3/4 müssen entfernt werden. (siehe Teileliste)
+
+**Wichtig**: **Vor** Anschluss des Analogsignals an den ESP muss mit einem Multimeter überprüft werden, das der Konverter im maximalen Fall (Füllhöhe 100%) nicht mehr als 3.3V bereitstellt. Andernsfalls kann der ESP oder ADS1115 zerstört werden.
 
 Der Sensor benötigt 12-36VDC, empfohlen sind 24VDC. Da für den ESP8266 bereits 5VDC verfügbar sind kann ein BoostKonverter zur Stromversorgung verwendet werden (siehe Teileliste).
+
+**Wichtig**: Der Levelsensor benötigt ca 300mA. Die Stromquelle muss entsprechend dimensioniert werden. 
 
 Alles zusammen in einem Schaltplan sowie fertig verdrahtet sieht es folgendermassen aus:
 
@@ -33,7 +37,19 @@ Alles zusammen in einem Schaltplan sowie fertig verdrahtet sieht es folgendermas
 <td><a href="images/LevelSensorElektronik2.jpg"><img src="images/LevelSensorElektronik2.jpg" width="300" target="_blank"></a></td>
 </tr></table>
 
+### Anschluss über einen ADS1115 Analog-Digital Converter (ADC)
+Bei vielen ESP32 ist der onboard ADC sehr ungenau. Z.b. schwankt der gemessene Wert bei einem stabilen Analogsignal über +/- 10%. Da bei dieser Volatilität eine stabile Füllhöhenmessung nicht möglich ist wird die Nutzung eines externen präzisen AnalogDigitalConverter empfohlen. Der ADS1115 ADC ist am i2c Bus anzuschließen. Wenn dieser am i2c-Bus erkannt wird, wird die i2c Adresse auf der Statusseite ausgewiesen. Diese Adresse kann dann auf der Konfigurationsseite des Sensors eingetragen werden.
+
+<table><tr>
+<td><a href="images/ads1115.jpg"><img src="images/ads1115.jpg" width="300" target="_blank"></a></td>
+<td><a href="images/circuit_ads1115_1.jpg"><img src="images/circuit_ads1115_1.jpg" width="300" target="_blank"></a></td>
+<td><a href="images/circuit_ads1115_2.jpg"><img src="images/circuit_ads1115_2.jpg" width="300" target="_blank"></a></td>
+</tr></table>
+
+***
+
 ### Teileliste
 1.    [x] [Level Transmitter Sensor 4-20mA](https://de.aliexpress.com/item/32861308733.html)
 1.    [x] [BoostConverter StepUp Adjustable Module](https://www.aliexpress.com/item/MT3608-DC-DC-Inverter-Boost-Converter-Voltage-Step-Up-Adjustable-Power-Step-up-Supply-Module-2A/32833505298.html)
 1.    [x] [Current to Voltage 4-20mA to 0-2.5V/3.3V/5V/10V Converter](https://www.ebay.de/itm/0-4-20mA-To-0-3-3V-5V-10V-Current-To-Voltage-Module-Transmitter-Signal-Converter/173575707259)
+1.    [ ] Optional: [ADS1115 I2C Analog-Digital-ADC-Modul 16-Bit 4-Kanal-ADC-Entwicklungsboard Analog-Digital-Wandlermodul](https://www.amazon.de/dp/B07QQTGC3W/ref=cm_sw_em_r_mt_dp_Q92BB4EMRR8HG2MFBQFS?_encoding=UTF8&psc=1)
