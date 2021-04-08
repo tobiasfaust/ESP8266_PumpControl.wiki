@@ -44,6 +44,11 @@ Hier müssen ggf. die Lötbrücken auf der Rückseite gesetzt werden.
 | ''0''| ''1''| 0x2F| 134, 135|
 | ''0''| ''0''| 0x30 (Default)| 136, 137|
 
+### Nutzung von 1Wire DS2408 Switches
+Sobald in der Basiskonfiguration 1Wire aktiviert wurde, erscheint in der Navigationsleiste ein weiterer Punkt "OneWire". Dort sind alle gefundenen DS2408 Switche aufgeführt. Jeder DS2408 stellt 8 Ports zur Verfügung. Welcher der 8 Ports von welchem DS2408 welche globale Portnummer hat, ist dort aufgeführt.
+
+[[images/page_onewire.jpg]]
+
 ### Nutzung der internen ESP8266 GPIO Ports
 
 | GPIO | Name | Port |
