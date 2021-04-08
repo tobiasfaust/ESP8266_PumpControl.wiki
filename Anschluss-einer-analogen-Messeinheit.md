@@ -27,7 +27,7 @@ Dieser Sensor gibt ein analoges Signal über 4-20mA. Es wird ein Konverter benö
 
 Der Sensor benötigt 12-36VDC, empfohlen sind 24VDC. Da für den ESP8266 bereits 5VDC verfügbar sind kann ein BoostKonverter zur Stromversorgung verwendet werden (siehe Teileliste).
 
-**Wichtig**: Der Levelsensor benötigt ca 300mA. Die Stromquelle muss entsprechend dimensioniert werden. 
+**Wichtig**: Der Levelsensor benötigt ca 300mA. Die Stromquelle muss entsprechend dimensioniert werden. Ein Anschluss an den 5V Pin des ESP ist nicht zu empfehlen. Das externe Netzteil mit mindestens 1A sollte sowohl am ESP als auch am Levelsensor angeschlossen werden.
 
 Alles zusammen in einem Schaltplan sowie fertig verdrahtet sieht es folgendermassen aus:
 
