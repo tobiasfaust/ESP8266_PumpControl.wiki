@@ -21,4 +21,4 @@ Folgende Libraries müssen als Zip oder über den LibraryManager installiert wer
 |ESPHTTPUpdateServer|https://github.com/tobiasfaust/ESPHTTPUpdateServer|ESP32|
 |ADS1115_WE|https://github.com/wollewald/ADS1115_WE|ESP8266/ESP32|
 
-Im einfachsten einfach das library.zip aus dem letzten [Release](https://github.com/tobiasfaust/ESP8266_PumpControl/releases)verwenden welches alle notwendigen Libraries enthält.
+Im einfachsten einfach das library.zip aus dem letzten [Release](https://github.com/tobiasfaust/ESP8266_PumpControl/releases) verwenden welches alle notwendigen Libraries enthält.
