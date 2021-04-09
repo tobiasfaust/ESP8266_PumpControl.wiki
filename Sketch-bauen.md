@@ -19,3 +19,6 @@ Folgende Libraries müssen als Zip oder über den LibraryManager installiert wer
 |Uptime|https://github.com/YiannisBourkelis/Uptime-Library|ESP8266/ESP32|
 |1Wire DS2408|https://github.com/tobiasfaust/arduino-ds2408|ESP8266/ESP32|
 |ESPHTTPUpdateServer|https://github.com/tobiasfaust/ESPHTTPUpdateServer|ESP32|
+|ADS1115_WE|https://github.com/wollewald/ADS1115_WE|ESP8266/ESP32|
+
+Im einfachsten einfach das library.zip aus dem letzten [Release](https://github.com/tobiasfaust/ESP8266_PumpControl/releases)verwenden welches alle notwendigen Libraries enthält.
