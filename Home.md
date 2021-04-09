@@ -11,13 +11,14 @@ Im [einfachsten Fall](Beispiel-Minimal-Installation) benötigt man aber nur ein 
 
 ### Nachfolgende Funktionen bietet dieser Sketch:
 * Steuerung fast beliebig viele Ventile/Relais über Kaskadierung von Controllern
-* kontinuierliche Messung des Füllstandes einer Zisterne via Ultraschall oder analoger Messeinheit
+* kontinuierliche Messung des Füllstandes einer Zisterne via Ultraschall, analoger Messeinheit oder eines externen Sensors
 * Anzeige des prozentualen Füllstandes über ein OLED
 * Senden des Füllstandes der Zisterne per MQTT (falls aktiviert)
 * Unterstützung einer automatisierten Umschaltung auf eine alternative Wasserzufuhr (zb. Trinkwasser) bei leerer Zisterne (Schwellwert einstellbar)
 * Einstellung einer maximalen, gleichzeitigen Bewässerung je nach maximal möglicher lokalen Fördermenge
 * selbständiges Schließen der Ventile nach Erreichen der Öffnungsdauer (on-for-timer)
 * Steuerung vollständig per MQTT
+* automatischer oder manueller Updateprozess falls ein neues Release vorliegt
 
 ### Advanced Features für komplexere Bewässerungsstrukturen
 Werden komplexere Bewässerungsstrukturen benötigt bei denen Angängigkeiten von Ventilen bestehen, so können diese ebenfalls als sogenannte "Relationen" in der Weboberfläche konfiguriert werden.
@@ -27,7 +28,9 @@ Als Beispiel sei eine oder mehrere verlegte Ringleitungen genannt bei dem jede R
 * bis zu 8x i2C PCF8574 Controller (also maximal 64 Ventile)
 * Ansteuerung der Ventile direkt über interne GPIOs 
 * bis zu 4x i2C TB6612FNG Motordriver für bistabile Ventile (also maximal 8 Ventile)
-* Ventile über den 1Wire DS2408 IC, mehrere DS2408 sind möglich 
+* Ventile über 1Wire DS2408 IC, mehrere DS2408 sind möglich 
 * Ultraschallsensor HCS-SR04 zur Füllstandsmessung
 * Analoge Messeinheit zur Füllstandsmessung
-* i2C OLED Display SSD1306
+* i2C OLED Display SSD1306 oder SH1106
+
+Die maximale Anzahl von Ventilen an einem ESP ist nur vom vorhandenen RAM Speicher abhängig. Ein ESP8266 mit 32KB RAM kann locker 5-8 Ventile steuern, bei mehr Ventilen oder vermehrter Nutzung von Relationen ist ein ESP32 mit 256KB RAM empfohlen.
