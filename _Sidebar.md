@@ -18,6 +18,7 @@
     - [Definition/Verschlüsselung der Portnummern](Definition-Verschlüsserung-der-Portnummern)
     - [Konfiguration der Ventile](Konfiguration-der-Ventile)
     - [Aufbau von Relationen](Aufbau-von-Relationen)
+    - [automatisches Update](Update-Automatisierung)
 1. [Steuerung via MQTT](Steuerung-via-MQTT)
 1. [Integration in FHEM](Integration-FHEM)
 1. [Beispiele zum Aufbau](Beispiele-zum-Aufbau)
