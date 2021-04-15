@@ -8,7 +8,7 @@
 1. Einchecken der Code Änderung
 1. Aufsetzen einer temporären Entwicklungsumgebung                                                                                               Installation der Board Cores                                                                                                                           Installation aller notwendigen Libraries                                                                                                              Kompilieren des Binaries, der uploadbaren Firmware für den ESP
 1. Erstellen des JSON Abschnitts für diese Firmware
-1. Hochladen des Binaries und der JSON Datei in meine AWS S3 Cloud
+1. Hochladen des Binaries und der JSON Datei in die AWS S3 Cloud
 1. Generierung des kompletten releases.json files inclusive der neuen JSON Datei
 
 
@@ -23,8 +23,8 @@ Falls es sich um eine PreLive oder sogar um eine Produktive Stable Version hande
  
  Das Ganze funktioniert mit dem folgenden Branching Model. Es gibt es 3 Branches:
  * master Branch als Produktivbranch
- * prelive Branch
- * development Branch
+ * prelive Branch als Qualitätssicherung / QS
+ * development Branch als Entwicklungsumgebung
  
 Entwickelt wird ausschliesslich im "development" Branch. Der master und prelive Branch sind für normale commits/Push über Branch permissions gesperrt. 
 Diese können nur über PullRequests verändert werden.
@@ -38,4 +38,9 @@ kümmert sich das im selben Ordner befindliche Script
 "[generateJSON.sh](https://github.com/tobiasfaust/ESP8266_PumpControl/blob/master/.github/workflows/generateJSON.sh)" 
 um die Generierung des JSON Teils für dieses Binary. 
 Anschliessend werden beide Dateien (Binary und JSON File) in die AWS S3 Cloud hochgeladen. 
-Dafür muss zuvor in AWS IAM ein neuer User erstellt werden der die unten beschriebene Rolle "aws_s3_policy.json" zugewiesen wird
+
+
+Im AWS Account muss ein neuer IAM User erstellt werden dem die neue Rolle [aws_s3_policy.json](https://github.com/tobiasfaust/ESP8266_PumpControl/blob/master/.github/workflows/AWS/aws_s3_policy.json) zugewiesen wird.
+
+Damit beim Hochladen eines neuen Releases in die AWS (Binaries + json File) das neue Release in die globale releases.json aufgenommen wird, muss ein Lamda Trigger erstellt werden der auf ein neues S3 Event reagiert. Sobald ein json File im S3 ankommt, wird die Funktion [lambda_function.py](https://github.com/tobiasfaust/ESP8266_PumpControl/blob/master/.github/workflows/AWS/lambda_function.py) ausgeführt. Diese Funktion löscht über die Unterfunktion [delete_old_objects.py](https://github.com/tobiasfaust/ESP8266_PumpControl/blob/master/.github/workflows/AWS/delete_old_objects.py) zuerst alle alten Releases. Nur die letzten 5 Releases pro Stage werden in der AWS gespeichert.<br>
+Anschließend werden in der lambda_function.py alle Einzel-Release-Json Files in der [releases.json](http://tfa-releases.s3-website.eu-central-1.amazonaws.com/ESP8266_PumpControl/releases.json) zusammengeführt.
