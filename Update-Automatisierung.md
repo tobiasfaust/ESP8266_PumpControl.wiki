@@ -1,0 +1,4 @@
+Mittels automatischem Update kann der ESP neue Releases abhängig der gewählten Stage [Produktion|PreLive|Development] vollautomatisch empfangen. Das spart die Zeit eines manuellen Updatens, insbesondere wenn man mehrere Devices im Einsatz hat. Wählt man die Option des manuellen Updates aus, so werden in einer Auswahlliste alle pro Stage zur Verfügung stehenden Releases angezeigt. Mit Klick auf den Button "Install" installiert man das ausgewählte Release und der ESP startet anschließend neu.
+
+Als Json File muss man immer die folgende Adresse angeben:
+http://tfa-releases.s3-website.eu-central-1.amazonaws.com/ESP8266_PumpControl/releases.json
