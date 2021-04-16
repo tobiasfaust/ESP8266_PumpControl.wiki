@@ -14,9 +14,6 @@ Seit Version 2.5.0 stehen die Binaries für die Architekturen ESP8266 und ESP32 
 <br>
 <br>
 <br>
-<br>
-<br>
-<br>
 In der Basiskonfiguration wird das Verhalten des automatisierten Updates eingestellt. Als Json File muss man immer die folgende Adresse angeben:
 <br>
 
