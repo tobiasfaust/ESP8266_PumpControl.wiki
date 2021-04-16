@@ -4,13 +4,10 @@ Alle 60min wird die aktuell installiert Version gegen die neueste verfügbare Ve
 <br>
 <br>
 <br>
-<br>
-<br>
 <img align="right" width="500" src="images/update_manu.png">
 Wählt man die Option des manuellen Updates aus, so werden in einer Auswahlliste alle pro Stage zur Verfügung stehenden Releases angezeigt. Mit Klick auf den Button "Install" installiert man das ausgewählte Release und der ESP startet anschließend neu.
 <br>
 Seit Version 2.5.0 stehen die Binaries für die Architekturen ESP8266 und ESP32 bereit.
-<br>
 <br>
 <br>
 <br>
