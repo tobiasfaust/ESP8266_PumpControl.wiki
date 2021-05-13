@@ -100,7 +100,7 @@ Die Parameter bedeuteten folgendes:
 | par_BF_dev                | Das Device des Bodenfeuchtesensors | BF_Tomaten|
 | par_PumpControl_dev       | Das MQTT Device der PumpControl Instanz die das Ventil steuert | PumpControl |
 | par_PumpControl_Ventil_dev| Das in der PunpControl Instanz definierte Subtopic zum Ventil | Ventil1 |
-| par_on-for-timer          | Die on-for-timer Definition zu dem Ventil in der MQTT PumpControl Instanz | valve3-on-for-timer |
+| par_on-for-timer          | Die on-for-timer Definition zu dem Ventil in der MQTT PumpControl Instanz | Ventil1-on-for-timer |
 | par_DOIF_Bew              | Das Device des dazugehörigen DOIF´s |DOIF_Bew_Tomaten | 
 | par_DOIF_enableAttr       | Nur zu verwenden wenn das DOIF remote via MQTT_DEVICE anggeschlossen sein sollte|mode|
 
