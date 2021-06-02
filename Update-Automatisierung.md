@@ -16,4 +16,5 @@ In der Basiskonfiguration wird das Verhalten des automatisierten Updates eingest
 <br>
 
 **ESP8266: http://tfa-releases.s3-website.eu-central-1.amazonaws.com/ESP8266_PumpControl/releases_ESP8266.json**
-**ESP82  : http://tfa-releases.s3-website.eu-central-1.amazonaws.com/ESP8266_PumpControl/releases_ESP32.json**
+<br>
+**ESP82: http://tfa-releases.s3-website.eu-central-1.amazonaws.com/ESP8266_PumpControl/releases_ESP32.json**
