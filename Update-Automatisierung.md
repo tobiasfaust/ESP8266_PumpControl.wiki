@@ -12,7 +12,8 @@ Wählt man die Option des manuellen Updates aus, so werden in einer Auswahlliste
 Seit Version 2.5.0 stehen die Binaries für die Architekturen ESP8266 und ESP32 bereit.
 <br>
 <br>
-In der Basiskonfiguration wird das Verhalten des automatisierten Updates eingestellt. Als "Update-URL" muss man immer die folgende Adresse angeben:
+In der Basiskonfiguration wird das Verhalten des automatisierten Updates eingestellt. Als "Update-URL" muss je nach Typ des ESP immer die folgende Adresse angegeben werden:
 <br>
 
-**http://tfa-releases.s3-website.eu-central-1.amazonaws.com/ESP8266_PumpControl/releases.json**
+**ESP8266: http://tfa-releases.s3-website.eu-central-1.amazonaws.com/ESP8266_PumpControl/releases_ESP8266.json**
+**ESP82  : http://tfa-releases.s3-website.eu-central-1.amazonaws.com/ESP8266_PumpControl/releases_ESP32.json**
